@@ -32,6 +32,8 @@
     <a href="#pipeline" data-tab="pipeline">Pipeline</a>
     <a href="#dw" data-tab="dw">Kho dữ liệu</a>
     <a href="#mining" data-tab="mining">Khai phá dữ liệu</a>
+    <a href="#radar" data-tab="radar">Radar sản phẩm</a>
+    <a href="#simulator" data-tab="simulator">Mô phỏng cải tiến</a>
   </nav>
 
   <main class="content">
@@ -217,10 +219,81 @@
         </div>
       </div>
     </section>
+    <section id="tab-radar" class="tab" hidden>
+      <div class="page-head">
+        <h1>Radar cảnh báo rủi ro sản phẩm</h1>
+        <p class="lead">So sánh tỷ lệ review 1–2 sao trong 30 ngày tính đến mốc đã chọn với 60 ngày liền trước.</p>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>Sản phẩm cần xem xét</h2></div>
+        <form id="radar-form" class="actions">
+          <label for="radar-date">Mốc đánh giá</label>
+          <input type="date" id="radar-date">
+          <button class="btn ghost small" id="radar-refresh">Xem Radar</button>
+          <button type="button" class="btn ghost small" id="radar-example">Tìm mốc có cảnh báo</button>
+        </form>
+        <p class="muted small" id="radar-example-status" role="status"></p>
+        <p class="muted small">Cảnh báo khi tỷ lệ tăng ít nhất 15 điểm phần trăm, với tối thiểu 20 review gần đây và 30 review ở giai đoạn đối chiếu.</p>
+        <p id="radar-status" role="status"></p>
+        <div class="table-wrap" id="radar-alerts"></div>
+      </div>
+      <div class="card" id="radar-detail" hidden aria-live="polite"></div>
+      <div class="card">
+        <div class="card-head"><h2>Kiểm thử hồi cứu</h2></div>
+        <p class="muted small">Sáu mốc cách nhau 30 ngày. Một lần giảm được ghi nhận khi điểm sao trung bình 30 ngày sau thấp hơn ít nhất 0,5 sao so với 30 ngày gần trước mốc. Chỉ đánh giá các cặp sản phẩm–mốc có ít nhất 20 review trong cửa sổ sau.</p>
+        <div id="radar-evaluation"></div>
+      </div>
+    </section>
+    <section id="tab-simulator" class="tab" hidden>
+      <div class="page-head">
+        <h1>Mô phỏng cải tiến sản phẩm</h1>
+        <p class="lead">Chọn sản phẩm và thử kịch bản khắc phục các vấn đề được nhắc đến trong review.</p>
+      </div>
+      <div class="card">
+        <form id="sim-search-form" class="actions">
+          <label for="sim-search">Tên sản phẩm hoặc mã ASIN</label>
+          <input id="sim-search" type="search" maxlength="100" placeholder="Ví dụ: moisturizer">
+          <button class="btn ghost small">Tìm sản phẩm</button>
+        </form>
+        <div class="actions">
+          <label for="sim-product">Sản phẩm</label>
+          <select id="sim-product" disabled></select>
+        </div>
+        <p class="muted" id="sim-status" role="status"></p>
+      </div>
+      <div id="sim-results" hidden>
+        <div class="card">
+          <div class="card-head"><h2>Kịch bản cải tiến</h2></div>
+          <p class="muted small">Chọn vấn đề và giả định tỷ lệ review 1–2 sao liên quan sẽ chuyển thành 4–5 sao. Mỗi review được tính một lần. Kết quả phụ thuộc vào giả định của bạn.</p>
+          <p class="muted small">Vấn đề được nhận diện bằng cụm từ tiếng Anh. Tỷ lệ mô phỏng = (số review tích cực hiện tại + tỷ lệ chuyển đổi × số review liên quan) / tổng số review.</p>
+          <fieldset style="border:0;padding:0;margin:0;min-width:0">
+            <legend>Vấn đề cần khắc phục</legend>
+            <div id="sim-aspects" class="table-wrap"></div>
+          </fieldset>
+          <div class="actions">
+            <label for="sim-conversion">Tỷ lệ chuyển đổi giả định</label>
+            <input id="sim-conversion" type="range" min="0" max="100" step="5" value="50">
+            <output id="sim-conversion-value" for="sim-conversion">50%</output>
+          </div>
+          <div class="tiles inline" id="sim-kpis" aria-live="polite"></div>
+          <div id="sim-bars"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h2>Luật kết hợp với review 1–2 sao</h2></div>
+          <p class="muted small">Apriori xét tối đa hai vấn đề cùng xuất hiện. Hiển thị luật có ít nhất 3 review đồng thời chứa vấn đề và được chấm 1–2 sao.</p>
+          <div id="sim-rules" class="table-wrap"></div>
+        </div>
+        <div class="card">
+          <div class="card-head"><h2>Mức liên hệ theo Logistic Regression</h2></div>
+          <p class="muted small">Hệ số dương cho thấy vấn đề đi cùng xác suất review 1–2 sao cao hơn khi giữ các khía cạnh còn lại cố định trong mô hình. Mô hình dùng để mô tả mối liên hệ trên sản phẩm đã chọn.</p>
+          <div id="sim-model" class="table-wrap"></div>
+        </div>
+      </div>
+    </section>
   </main>
 </div>
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="/static/app.js"></script>
+<script src="/static/app.js?v=product-simulator"></script>
 </body>
 </html>

@@ -195,6 +195,19 @@ a { color: var(--accent); }
 .btn.ghost:hover { background: var(--surface-2); filter: none; }
 .btn.small { padding: 4px 10px; font-size: 12px; }
 .actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+#tab-simulator .actions + .actions { margin-top: 10px; }
+#sim-search, #sim-product {
+  max-width: 100%;
+  min-width: 0;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+#sim-product { width: min(100%, 44rem); text-overflow: ellipsis; }
+#sim-bars progress { width: min(100%, 22rem); }
 .input {
   width: 100%; font: inherit; color: var(--ink);
   background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 7px 10px;

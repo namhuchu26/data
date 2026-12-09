@@ -13,6 +13,7 @@ import threading
 import time
 import urllib.parse
 from contextlib import asynccontextmanager
+from datetime import date
 from decimal import Decimal
 from pathlib import Path
 
@@ -20,12 +21,15 @@ import httpx
 import psycopg2
 import psycopg2.extras
 import pyarrow.parquet as pq
-from fastapi import FastAPI, File, Form, HTTPException, UploadFile
+from fastapi import FastAPI, File, Form, HTTPException, Query, UploadFile
 from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from minio import Minio
 from minio.error import S3Error
 from pydantic import BaseModel
+
+import radar
+import simulator
 
 MINIO = Minio(os.getenv("MINIO_ENDPOINT", "localhost:9000"),
               access_key=os.getenv("MINIO_ACCESS_KEY", "minioadmin"),
@@ -133,6 +137,44 @@ def dw_query(sql: str, params=None, readonly=False, limit=None):
 
 def rows(sql, params=None):
     return dw_query(sql, params)[1]
+
+
+def radar_rows(sql, params=None):
+    try:
+        return dw_query(sql, params, readonly=True)[1]
+    except psycopg2.errors.UndefinedTable as exc:
+        raise HTTPException(503, "Kho dữ liệu chưa được nạp. Hãy chạy pipeline.") from exc
+
+
+@app.get("/api/radar")
+def radar_overview(cutoff: date | None = None):
+    try:
+        return radar.dashboard(radar_rows, cutoff)
+    except ValueError as exc:
+        raise HTTPException(422, str(exc)) from exc
+
+
+@app.get("/api/radar/product")
+def radar_product(cutoff: date, asin: str = Query(min_length=1, max_length=64)):
+    return radar.product_detail(radar_rows, asin, cutoff)
+
+
+@app.get("/api/radar/example")
+def radar_example():
+    return radar.example_cutoff(radar_rows)
+
+
+@app.get("/api/simulator/products")
+def simulator_products(q: str = Query(default="", max_length=100)):
+    return simulator.products(radar_rows, q.strip())
+
+
+@app.get("/api/simulator/analysis")
+def simulator_analysis(asin: str = Query(min_length=1, max_length=20)):
+    result = simulator.analyse(radar_rows, asin.strip().upper())
+    if result is None:
+        raise HTTPException(404, "Không tìm thấy review cho sản phẩm này.")
+    return result
 
 
 # =================================================================== health / config

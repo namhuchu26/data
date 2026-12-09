@@ -890,6 +890,260 @@ async function loadErrors() {
   } catch (e) { $("#mn-errors").innerHTML = '<p class="muted">Chưa có dữ liệu.</p>'; }
 }
 
+// ----------------------------------------------------------------- product radar
+const radarStatus = $("#radar-status");
+let radarCutoff = null;
+let radarSelection = 0;
+
+function radarReview(review) {
+  return `<div class="err"><div class="err-head">${esc(review.day)} · ${esc(review.rating)}★</div>
+    <div>${esc(review.text ?? "")}</div></div>`;
+}
+
+async function showRadarProduct(button) {
+  const panel = $("#radar-detail");
+  const request = ++radarSelection;
+  panel.hidden = false;
+  panel.textContent = "Đang tải review và xu hướng…";
+  try {
+    const detail = await api("/api/radar/product?" + qs({ asin: button.dataset.asin, cutoff: radarCutoff }));
+    if (request !== radarSelection) return;
+    const pct = (n, total) => total ? fmt.pct(100 * n / total) : "–";
+    panel.innerHTML = `<div class="card-head"><h2>${esc(button.dataset.title)}</h2>
+      <span class="muted">${esc(button.dataset.asin)}</span></div>
+      <h3>Xu hướng tỷ lệ review 1–2 sao</h3>
+      <div class="table-wrap"><table class="table"><thead><tr>
+        <th>Khoảng ngày trước mốc</th><th>Số review</th><th>Review 1–2 sao</th><th>Tỷ lệ</th>
+      </tr></thead><tbody>${detail.trend.map((r) => `<tr><td>${10 * r.bucket}–${10 * r.bucket + 9}</td>
+        <td>${r.reviews}</td><td>${r.negative}</td><td>${pct(r.negative, r.reviews)}</td></tr>`).join("")}
+      </tbody></table></div>
+      <h3>Chủ đề được nhắc trong review 1–2 sao</h3>
+      <p class="muted small">Ghép theo từ khóa tiếng Anh. Một review có thể nhắc nhiều chủ đề.</p>
+      ${detail.topics.map((t) => `<details><summary>${esc(t.name)} · ${t.recent} review trong 30 ngày gần nhất
+        · ${t.baseline} review trong 60 ngày đối chiếu</summary>
+        ${t.evidence.map(radarReview).join("") || '<p class="muted">Không có ví dụ gần đây.</p>'}</details>`).join("")
+        || '<p class="muted">Chưa tìm thấy chủ đề theo bộ từ khóa hiện có.</p>'}
+      <h3>Review 1–2 sao gần nhất</h3>
+      <div class="errors">${detail.evidence.map(radarReview).join("")
+        || '<p class="muted">Chưa có trích đoạn review trong cửa sổ này.</p>'}</div>`;
+  } catch (e) {
+    if (request === radarSelection) panel.textContent = e.message;
+  }
+}
+
+function renderRadarEvaluation(e) {
+  if (!e?.evaluated) return '<p class="muted">Chưa đủ dữ liệu cho kiểm thử hồi cứu.</p>';
+  const row = (label, flagged, hits) => `<tr><th scope="row">${label}</th><td>${flagged}</td><td>${hits}</td>
+    <td>${flagged - hits}</td><td>${flagged ? fmt.pct(100 * hits / flagged) : "–"}</td>
+    <td>${e.drops ? fmt.pct(100 * hits / e.drops) : "–"}</td></tr>`;
+  return `<p>${fmt.int(e.evaluated)} cặp sản phẩm–mốc đủ dữ liệu · ${fmt.int(e.drops)} lần giảm điểm sao.</p>
+    <div class="table-wrap"><table class="table"><thead><tr><th>Quy tắc</th><th>Cảnh báo</th>
+      <th>Giảm sau cảnh báo</th><th>Không đạt ngưỡng giảm</th><th>Precision</th><th>Recall</th>
+    </tr></thead><tbody>${row("Radar", e.flagged, e.hits)}
+      ${row("Điểm sao đã giảm ≥ 0,5", e.stars_flagged, e.stars_hits)}</tbody></table></div>`;
+}
+
+let radarLoadedAt = 0;
+TABS.radar = {
+  async load() {
+    if (Date.now() - radarLoadedAt < 300000 || $("#radar-refresh").disabled) return 300000;
+    radarStatus.textContent = "Đang phân tích dữ liệu…";
+    $("#radar-refresh").disabled = true;
+    try {
+      const dateInput = $("#radar-date");
+      const data = await api("/api/radar" + (dateInput.value ? "?" + qs({ cutoff: dateInput.value }) : ""));
+      if (data.cutoff) {
+        dateInput.min = data.first_day;
+        dateInput.max = data.last_day;
+        dateInput.value = data.cutoff;
+      }
+      if (radarCutoff !== data.cutoff) {
+        radarSelection++;
+        $("#radar-detail").hidden = true;
+      }
+      radarCutoff = data.cutoff;
+      radarStatus.textContent = !data.cutoff ? "Kho chưa có review để phân tích."
+        : `Mốc dữ liệu ${data.cutoff} · ${fmt.int(data.eligible)} sản phẩm đủ mẫu · ${fmt.int(data.alert_count)} cảnh báo`
+          + (data.alert_count > data.alerts.length ? ` · Hiển thị ${data.alerts.length} cảnh báo đầu` : "");
+      $("#radar-alerts").innerHTML = data.alerts.length ? `<table class="table"><thead><tr>
+        <th>Sản phẩm</th><th>Review 1–2★ gần đây</th><th>Review 1–2★ đối chiếu</th><th>Mức tăng</th><th>Sao gần đây</th>
+        </tr></thead><tbody>${data.alerts.map((a) => `<tr><td>
+          <button class="btn ghost small" data-asin="${esc(a.parent_asin)}" data-title="${esc(a.title || a.parent_asin)}">${esc(a.title || a.parent_asin)}</button>
+          <div class="muted small">${esc(a.brand ?? "")} · ${esc(a.parent_asin)}</div></td>
+          <td>${fmt.pct(100 * a.recent_rate)} (${a.recent_negative}/${a.recent_n})</td>
+          <td>${fmt.pct(100 * a.baseline_rate)} (${a.baseline_negative}/${a.baseline_n})</td>
+          <td>+${fmt.dec(100 * a.rise, 1)} đpt</td><td>${fmt.dec(a.recent_rating, 2)}★</td></tr>`).join("")}
+        </tbody></table>` : (data.cutoff ? `<p class="muted">${data.eligible
+          ? "Chưa có sản phẩm vượt ngưỡng cảnh báo."
+          : "Không có sản phẩm đủ số review tại mốc này. Hãy thử chọn mốc khác."}</p>` : "");
+      $("#radar-evaluation").innerHTML = renderRadarEvaluation(data.evaluation);
+      radarLoadedAt = Date.now();
+    } catch (e) {
+      radarStatus.textContent = e.message;
+      $("#radar-alerts").replaceChildren();
+      $("#radar-evaluation").replaceChildren();
+    } finally {
+      $("#radar-refresh").disabled = false;
+    }
+    return 300000;
+  },
+};
+$("#radar-alerts").onclick = (event) => {
+  const button = event.target.closest("button[data-asin]");
+  if (button) showRadarProduct(button);
+};
+function reloadRadar() {
+  radarLoadedAt = 0;
+  radarSelection++;
+  $("#radar-detail").hidden = true;
+  return refresh();
+}
+$("#radar-form").onsubmit = (event) => {
+  event.preventDefault();
+  $("#radar-example-status").textContent = "";
+  reloadRadar();
+};
+$("#radar-example").onclick = async (event) => {
+  const button = event.currentTarget;
+  const status = $("#radar-example-status");
+  if ($("#radar-refresh").disabled) {
+    status.textContent = "Radar đang tải dữ liệu. Hãy bấm lại khi nút Xem Radar hoạt động.";
+    return;
+  }
+  button.disabled = true;
+  $("#radar-refresh").disabled = true;
+  status.textContent = "Đang tìm trong các mốc lịch sử cách nhau 30 ngày…";
+  try {
+    const example = await api("/api/radar/example");
+    if (!example.cutoff) {
+      status.textContent = "Chưa tìm thấy cảnh báo trong các mốc lịch sử đã kiểm tra.";
+      return;
+    }
+    $("#radar-date").value = example.cutoff;
+    status.textContent = `Đã chọn mốc lịch sử ${example.cutoff} có ${fmt.int(example.alert_count)} cảnh báo.`;
+    $("#radar-refresh").disabled = false;
+    if (current === "radar") await reloadRadar();
+    else radarLoadedAt = 0;
+  } catch (e) {
+    status.textContent = e.message;
+  } finally {
+    button.disabled = false;
+    $("#radar-refresh").disabled = false;
+  }
+};
+
+// ----------------------------------------------------------------- product improvement simulator
+let simAnalysis = null;
+let simInitialized = false;
+let simRequest = 0;
+const simStatus = $("#sim-status");
+const simProduct = $("#sim-product");
+
+function drawScenario() {
+  if (!simAnalysis) return;
+  const { positive, total, negative_groups } = simAnalysis;
+  const selection = $$("#sim-aspects input:checked").reduce((mask, input) => mask | Number(input.value), 0);
+  const conversion = Number($("#sim-conversion").value);
+  const affected = negative_groups.reduce((count, group) =>
+    count + ((selection & group.mask) ? group.reviews : 0), 0);
+  const before = 100 * positive / total;
+  const improvement = conversion * affected / total;
+  const after = before + improvement;
+  $("#sim-conversion-value").textContent = fmt.pct(conversion, 0);
+  $("#sim-kpis").innerHTML = [
+    ["Tích cực hiện tại", fmt.pct(before)],
+    ["Tích cực mô phỏng", fmt.pct(after)],
+    ["Mức tăng giả định", `+${fmt.dec(improvement, 2)} đpt`],
+    ["Review 1–2 sao liên quan", fmt.int(affected)],
+  ].map(([label, value]) => `<div class="tile"><div class="tile-label">${label}</div>
+    <div class="tile-value">${value}</div></div>`).join("");
+  $("#sim-bars").innerHTML = [["Trước cải tiến", before], ["Sau cải tiến (mô phỏng)", after]]
+    .map(([label, value]) => `<div class="actions"><span>${label}</span>
+      <progress max="100" value="${value}" aria-label="${label}"></progress><span>${fmt.pct(value)}</span></div>`).join("");
+}
+
+function renderSimulator(data) {
+  const aspectRows = data.aspects.map((a) => `<tr><td><label>
+    <input type="checkbox" value="${a.mask}" ${a.negative ? "" : "disabled"}> ${esc(a.title)}</label></td>
+    <td>${fmt.int(a.mentions)}</td><td>${fmt.int(a.negative)}</td>
+    <td>+${fmt.dec(100 * a.negative / data.total, 2)} đpt</td></tr>`).join("");
+  $("#sim-aspects").innerHTML = `<table class="table"><thead><tr>
+    <th>Vấn đề</th><th>Review khớp từ khóa</th><th>Trong đó 1–2 sao</th><th>Mức tăng nếu chuyển 100%</th>
+    </tr></thead><tbody>${aspectRows}</tbody></table>`;
+  $("#sim-rules").innerHTML = data.rules.length ? `<table class="table"><thead><tr>
+    <th>Vấn đề xuất hiện cùng lúc</th><th>Review khớp luật</th><th>Support</th><th>Confidence</th><th>Lift</th>
+    </tr></thead><tbody>${data.rules.map((r) => `<tr><td>${r.aspects.map(esc).join(" + ")} → 1–2 sao</td>
+    <td>${fmt.int(r.joint)}/${fmt.int(r.antecedent)}</td><td>${fmt.pct(100 * r.support, 2)}</td>
+    <td>${fmt.pct(100 * r.confidence)}</td><td>${fmt.dec(r.lift, 2)}×</td></tr>`).join("")}</tbody></table>`
+    : '<p class="muted">Chưa đủ review để tạo luật kết hợp cho sản phẩm này.</p>';
+  $("#sim-model").innerHTML = data.coefficients.length ? `<table class="table"><thead><tr>
+    <th>Khía cạnh</th><th>Hệ số log-odds</th><th>Tỷ số odds</th></tr></thead>
+    <tbody>${data.coefficients.map((r) => `<tr><td>${esc(r.title)}</td>
+    <td>${fmt.dec(r.coefficient, 3)}</td><td>${fmt.dec(Math.exp(r.coefficient), 2)}×</td></tr>`).join("")}</tbody></table>`
+    : '<p class="muted">Chưa đủ dữ liệu ở cả hai lớp hoặc chưa có khía cạnh đủ mẫu để khớp mô hình.</p>';
+  drawScenario();
+}
+
+async function analyseSimulatorProduct() {
+  const request = ++simRequest;
+  simAnalysis = null;
+  $("#sim-results").hidden = true;
+  if (!simProduct.value) return;
+  simStatus.textContent = "Đang phân tích review của sản phẩm…";
+  try {
+    const data = await api("/api/simulator/analysis?" + qs({ asin: simProduct.value }));
+    if (request !== simRequest) return;
+    simAnalysis = data;
+    renderSimulator(data);
+    simStatus.textContent = `${fmt.int(data.total)} review · ${fmt.int(data.positive)} tích cực (4–5 sao)
+      · ${fmt.int(data.neutral)} trung tính (3 sao) · ${fmt.int(data.negative)} tiêu cực (1–2 sao).`;
+    $("#sim-results").hidden = false;
+  } catch (error) {
+    if (request === simRequest) simStatus.textContent = error.message;
+  }
+}
+
+async function searchSimulatorProducts() {
+  const request = ++simRequest;
+  simProduct.disabled = true;
+  simProduct.replaceChildren();
+  simAnalysis = null;
+  $("#sim-results").hidden = true;
+  simStatus.textContent = "Đang tìm sản phẩm…";
+  try {
+    const products = await api("/api/simulator/products?" + qs({ q: $("#sim-search").value.trim() }));
+    if (request !== simRequest) return;
+    if (!products.length) {
+      simStatus.textContent = "Không tìm thấy sản phẩm. Hãy thử tên khác hoặc mã ASIN.";
+      return;
+    }
+    for (const p of products) {
+      simProduct.add(new Option(`${p.title || p.parent_asin} · ${fmt.int(p.reviews)} review`, p.parent_asin));
+    }
+    simProduct.disabled = false;
+    await analyseSimulatorProduct();
+  } catch (error) {
+    if (request === simRequest) {
+      simStatus.textContent = error.message;
+      simInitialized = false;
+    }
+  }
+}
+
+TABS.simulator = {
+  async load() {
+    if (!simInitialized) {
+      simInitialized = true;
+      await searchSimulatorProducts();
+    }
+    return 300000;
+  },
+};
+$("#sim-search-form").onsubmit = (event) => { event.preventDefault(); searchSimulatorProducts(); };
+simProduct.onchange = analyseSimulatorProduct;
+$("#sim-aspects").onchange = drawScenario;
+$("#sim-conversion").oninput = drawScenario;
+
 // ----------------------------------------------------------------- init
 (async function init() {
   setupTheme(); setupLake(); setupSql(); setupChartTables();
