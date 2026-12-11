@@ -1,10 +1,13 @@
 """Bước 1 - Extract: thu thập 3 nguồn vào Raw Zone của Data Lake (giữ nguyên bản gốc)."""
 import datetime as dt
 import json
+import logging
 
 import requests
 
 from . import config, lake
+
+log = logging.getLogger(__name__)
 
 
 def _raw_key(source: str, filename: str) -> str:
@@ -12,18 +15,33 @@ def _raw_key(source: str, filename: str) -> str:
     return f"{source}/ingest_date={dt.date.today().isoformat()}/{filename}"
 
 
+def _fallback(key: str, err: Exception) -> dict:
+    """Nguồn không truy cập được: dùng bản mới nhất đã có trong raw (Data Lake giữ bản gốc)."""
+    prefix = key.split("ingest_date=")[0]
+    try:
+        old = lake.latest_key(config.RAW, prefix)
+    except FileNotFoundError:
+        raise err  # chưa từng tải lần nào thì không có gì để dùng lại
+    log.warning("Không lấy được nguồn (%s). Dùng bản cũ trong Data Lake: %s", err, old)
+    return {"key": old, "bytes": lake.stat_or_none(config.RAW, old).size, "skipped": True,
+            "fallback": True}
+
+
 def _download_to_lake(url: str, key: str) -> dict:
     """Stream file từ URL thẳng vào MinIO. Bỏ qua nếu hôm nay đã tải đủ dung lượng."""
     lake.ensure_buckets()
-    with requests.get(url, stream=True, timeout=60) as r:
-        r.raise_for_status()
-        size = int(r.headers.get("Content-Length", 0))
-        existing = lake.stat_or_none(config.RAW, key)
-        if existing and size and existing.size == size:
-            return {"key": key, "bytes": size, "skipped": True}
-        r.raw.decode_content = False  # giữ nguyên file .gz gốc
-        lake.put_stream(config.RAW, key, r.raw, "application/gzip",
-                        metadata={"source-url": url})
+    try:
+        with requests.get(url, stream=True, timeout=60) as r:
+            r.raise_for_status()
+            size = int(r.headers.get("Content-Length", 0))
+            existing = lake.stat_or_none(config.RAW, key)
+            if existing and size and existing.size == size:
+                return {"key": key, "bytes": size, "skipped": True}
+            r.raw.decode_content = False  # giữ nguyên file .gz gốc
+            lake.put_stream(config.RAW, key, r.raw, "application/gzip",
+                            metadata={"source-url": url})
+    except requests.RequestException as e:
+        return _fallback(key, e)
     return {"key": key, "bytes": lake.stat_or_none(config.RAW, key).size, "skipped": False}
 
 

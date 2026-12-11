@@ -4,11 +4,14 @@ Toàn bộ hệ thống chạy bằng Docker và được quản lý tập trung
 
 ```
  Nguồn 1: Amazon Reviews (.jsonl.gz) ─┐
- Nguồn 2: Amazon Metadata (.jsonl.gz) ─┼─► Airflow DAG ─► MinIO Data Lake ─► PostgreSQL (Star Schema) ─► ML / DL
- Nguồn 3: World Bank API (JSON)  ──────┘    (điều phối)    raw/staging/curated   fact + 3 dim              NB · LR · LSTM
+ Nguồn 2: Amazon Metadata (.jsonl.gz) ─┼─► Airflow DAG ─► MinIO Data Lake ─► PostgreSQL (Star Schema) ─► Khai phá
+ Nguồn 3: World Bank API (JSON)  ──────┘    (điều phối)    raw/staging/curated   fact + 3 dim              OLAP · NB · LR · BiLSTM
+                                                                                                       Radar · Apriori · mô phỏng
                                                    │               │                     │                      │
                                                    └───────────────┴──── Portal :8000 ───┴──────────────────────┘
-                                                  Tổng quan · Data Lake (realtime) · Pipeline · Kho dữ liệu · Khai phá
+                                                  Tổng quan · Data Lake · Pipeline · Kho dữ liệu · Khai phá · Radar sản phẩm · Mô phỏng cải tiến
+
+ Kho ─► build_dataset ─► curated (dataset) ─► NB, LR (Airflow) + BiLSTM (Colab, thủ công); LR ghi điểm cảm xúc ngược vào kho
 ```
 
 | Thành phần | Công nghệ | Địa chỉ | Tài khoản |

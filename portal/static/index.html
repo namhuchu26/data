@@ -264,11 +264,11 @@
       <div id="sim-results" hidden>
         <div class="card">
           <div class="card-head"><h2>Kịch bản cải tiến</h2></div>
-          <p class="muted small">Chọn vấn đề và giả định tỷ lệ review 1–2 sao liên quan sẽ chuyển thành 4–5 sao. Mỗi review được tính một lần. Kết quả phụ thuộc vào giả định của bạn.</p>
-          <p class="muted small">Vấn đề được nhận diện bằng cụm từ tiếng Anh. Tỷ lệ mô phỏng = (số review tích cực hiện tại + tỷ lệ chuyển đổi × số review liên quan) / tổng số review.</p>
+          <p class="muted small">Chọn vấn đề và giả định tỷ lệ review 1–2 sao liên quan sẽ chuyển thành 4–5 sao. Mỗi review được tính một lần. Kết quả phụ thuộc vào giả định của bạn. Tỷ lệ mô phỏng = (số review tích cực hiện tại + tỷ lệ chuyển đổi × số review liên quan) / tổng số review.</p>
           <fieldset style="border:0;padding:0;margin:0;min-width:0">
-            <legend>Vấn đề cần khắc phục</legend>
-            <div id="sim-aspects" class="table-wrap"></div>
+            <legend>Vấn đề cần khắc phục (phát hiện tự động)</legend>
+            <p class="muted small">Từ và cụm từ trong review của chính sản phẩm này, xuất hiện ở review 1–2 sao nhiều hơn ở review 4–5 sao (tỷ lệ "gấp" = tần suất trong review 1–2 sao chia cho tần suất trong review 4–5 sao), và chênh lệch đã qua kiểm định Fisher (p &lt; 0,05). Cột đầu hiện cách khách viết thường gặp nhất trong review gốc. Cần đọc ví dụ để hiểu đúng nghĩa. Đo trên 260 review gán nhãn tay: khoảng 56–76% cụm từ gọi đúng tên một vấn đề.</p>
+            <div id="sim-discovered" class="table-wrap"></div>
           </fieldset>
           <div class="actions">
             <label for="sim-conversion">Tỷ lệ chuyển đổi giả định</label>
@@ -280,12 +280,12 @@
         </div>
         <div class="card">
           <div class="card-head"><h2>Luật kết hợp với review 1–2 sao</h2></div>
-          <p class="muted small">Apriori xét tối đa hai vấn đề cùng xuất hiện. Hiển thị luật có ít nhất 3 review đồng thời chứa vấn đề và được chấm 1–2 sao.</p>
+          <p class="muted small">Apriori xét tối đa hai vấn đề (cụm từ ở bảng trên) cùng xuất hiện. Hiển thị luật có ít nhất 3 review đồng thời chứa vấn đề và được chấm 1–2 sao.</p>
           <div id="sim-rules" class="table-wrap"></div>
         </div>
         <div class="card">
           <div class="card-head"><h2>Mức liên hệ theo Logistic Regression</h2></div>
-          <p class="muted small">Hệ số dương cho thấy vấn đề đi cùng xác suất review 1–2 sao cao hơn khi giữ các khía cạnh còn lại cố định trong mô hình. Mô hình dùng để mô tả mối liên hệ trên sản phẩm đã chọn.</p>
+          <p class="muted small">Hệ số dương cho thấy vấn đề đi cùng xác suất review 1–2 sao cao hơn khi giữ các vấn đề còn lại cố định trong mô hình. Mô hình dùng để mô tả mối liên hệ trên sản phẩm đã chọn.</p>
           <div id="sim-model" class="table-wrap"></div>
         </div>
       </div>
@@ -294,6 +294,6 @@
 </div>
 <div class="toast" id="toast" role="status" hidden></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="/static/app.js?v=product-simulator"></script>
+<script src="/static/app.js?v=product-simulator-6"></script>
 </body>
 </html>

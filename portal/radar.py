@@ -1,5 +1,21 @@
 """Product risk signals and retrospective evaluation on the warehouse snapshot."""
+import html
+import re
 from datetime import date
+
+_TAG = re.compile(r"<[^>]*>|<[^>]*$")  # thẻ HTML, kể cả thẻ bị cắt dở ở cuối đoạn trích
+_SPACE = re.compile(r"\s+")
+
+
+def clean_text(text):
+    """Văn bản gốc của Amazon chứa thẻ <br /> và ký tự mã hóa (&#34;): đổi về chữ thường để hiển thị."""
+    if not text:
+        return text
+    return _SPACE.sub(" ", html.unescape(_TAG.sub(" ", text))).strip()
+
+
+def _clean_reviews(reviews):
+    return [{**r, "text": clean_text(r.get("text"))} for r in reviews]
 
 
 RECENT_DAYS = 30
@@ -160,4 +176,6 @@ def product_detail(query, asin: str, cutoff: date):
           AND t.full_date > %(cutoff)s::date - %(recent)s AND t.full_date <= %(cutoff)s::date
         ORDER BY t.full_date DESC, f.review_key DESC LIMIT 5
     """, params)
-    return {"trend": trend, "topics": topics, "evidence": evidence}
+    for topic in topics:
+        topic["evidence"] = _clean_reviews(topic["evidence"])
+    return {"trend": trend, "topics": topics, "evidence": _clean_reviews(evidence)}

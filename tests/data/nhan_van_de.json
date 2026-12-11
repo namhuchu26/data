@@ -1,0 +1,2665 @@
+{
+ "mo_ta": "Bộ nhãn tay để đo phần 'Vấn đề phát hiện tự động' của tab Mô phỏng. Mỗi review 1–2 sao được gán các vấn đề cụ thể mà nó nhắc tới; review chỉ chê chung chung (horrible, waste of money...) để danh sách rỗng. Kem DMSO: 50/112 review 1–2 sao (chọn cố định theo md5(review_key)); 4 sản phẩm còn lại: toàn bộ. Nhãn do Claude gán nháp ngày 2026-12-11, nhóm cần đọc lại. 'tu_goi_ten': các gốc từ gọi tên từng vấn đề; một cụm được tính là đúng khi có từ bắt đầu bằng một gốc của vấn đề X và ít nhất một nửa số review đã gán nhãn chứa cụm đó có vấn đề X. Hai sản phẩm có 'kiem_tra_doc_lap': true (máy khuếch tán InnoGear, kem khử mùi Lume, toàn bộ review 1–2 sao) được gán nhãn sau khi đã chọn xong cách lọc, chỉ dùng để kiểm tra độc lập.",
+ "san_pham": {
+  "B00J7QCNDU": {
+   "van_de": {
+    "ineffective": "Không có tác dụng giảm đau",
+    "weak": "Yếu, không giống DMSO nguyên chất",
+    "scent": "Mùi khó chịu hoặc sai mùi",
+    "irritation": "Kích ứng, phản ứng da",
+    "safety": "Lo ngại an toàn (nhãn ghi chỉ dùng làm dung môi)",
+    "return": "Không trả hàng được",
+    "greasy": "Nhờn, đặc",
+    "packaging": "Bao bì hỏng, sản phẩm khô",
+    "shipping": "Giao hàng"
+   },
+   "review": [
+    {
+     "review_key": 13861,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Not for me | I have friends who swear by the effectiveness of this product for pain relief, so I don't want to condem it entirely. What I can say is that I got zero benefit from using it."
+    },
+    {
+     "review_key": 29261,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Did nothing | Waste of $15. Save your money. I’m convinced that people who think this works are just experiencing a placebo effect. Smelled ok."
+    },
+    {
+     "review_key": 29927,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "DMSO CREAM | I bought this on a recommendation for my BRP, but it doesn't work well enough to stop my itching. Not much helps, but when you have BRP, not much helps besides ice."
+    },
+    {
+     "review_key": 79551,
+     "rating": 2,
+     "van_de": [
+      "weak",
+      "greasy",
+      "scent"
+     ],
+     "text": "Don't like the scent or consistency | This dmso is weak, it's greasy and the rose scent irritates my sinuses. I had read reviews saying that the smell was very light but that's not the case. I recently got another brand and I like it much better."
+    },
+    {
+     "review_key": 90816,
+     "rating": 2,
+     "van_de": [
+      "scent",
+      "ineffective"
+     ],
+     "text": "Okay product | No rose scent and don’t notice any pain relief!!"
+    },
+    {
+     "review_key": 93437,
+     "rating": 1,
+     "van_de": [
+      "shipping",
+      "weak",
+      "ineffective"
+     ],
+     "text": "DMSO cream | started out 'buy before ** and receive by Monday July 11. afternoon of 11 checked tracking - oh you won't receive it until the 12th. Paying $99 a year for Prime 2 day shipping.. :( 12th 4:50 pm - have a storm door, dogs sitting at door, before I could get across the room, the UPS guy opened the door, threw it in the house and ran back to his truck. The item itself is not nearly as strong as the original DMSO is, doesn't work hardly at all. the jar was not as large as it looked in the picture. All in all, very disappointed."
+    },
+    {
+     "review_key": 100312,
+     "rating": 2,
+     "van_de": [
+      "packaging"
+     ],
+     "text": "TAPE IS A MAGICAL TOOL | I should have looked at the photos. Seriously this was in a sealed bag but the lid was popping off leaving product every where. Would it really send you over budget to remedy this? It's unfortunate even if the the product is great I will not buy this again based solely on this issue."
+    },
+    {
+     "review_key": 124304,
+     "rating": 1,
+     "van_de": [
+      "safety"
+     ],
+     "text": "One Star | Get a prescription. Much safer and pure."
+    },
+    {
+     "review_key": 149694,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "... that this cream would offer some relief but i'm sad to say no relief at all | I have chronic back pain at the end of the day and I was hoping that this cream would offer some relief but i'm sad to say no relief at all."
+    },
+    {
+     "review_key": 159899,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "High hopes | I can't lie but this product didn't work for me at all. I have a knee with Bursitis that swells up with pain. I had read all the positive reviews for this Dsmo and was hoping it would work instead of taking Ibuprofen. Sadly it didn't work me."
+    },
+    {
+     "review_key": 236692,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Two Stars | Smells good, but did not take the pain away."
+    },
+    {
+     "review_key": 271708,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Bad | Didn’t work"
+    },
+    {
+     "review_key": 281211,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Hoped it would help more. | I can't really say that it helped me as much as one of my friends said that it helped them but I will use it some more to know for sure. My husband has used it for two days on his knee and he thinks it is better so we will see if it indeed remains better or not."
+    },
+    {
+     "review_key": 302732,
+     "rating": 2,
+     "van_de": [
+      "ineffective",
+      "scent"
+     ],
+     "text": "Did not like | I have stopped using this. It was a waste of money and does not smell all that good, but that's the nature of DMSO. I put it on my back on the right side where I have been having a lot of aches & pains. I did not notice that it did anything to alleviate the pain. I realize that it is a carrier & is supposed to be mixed with other medicine, but what?"
+    },
+    {
+     "review_key": 316508,
+     "rating": 2,
+     "van_de": [
+      "safety"
+     ],
+     "text": "Not the best choice.. | Well, I am sure this company has great intentions, but after reading up on DMSO, I discovered that it's not a good idea to have other 'carriers' like rose fragrance and aloe vera lotion combined with DMSO. It's a natural solvent and carries everything else with it directly into the blood stream. So I am afraid to use this product. I put it on once, then read up on it. There are no other ingredients listed (that I could find) as to the nature of the rose fragrance or the aloe cream. Sorry. I wish I could return it."
+    },
+    {
+     "review_key": 347646,
+     "rating": 1,
+     "van_de": [
+      "weak",
+      "ineffective"
+     ],
+     "text": "One Star | Came on time but does not work like I remmember dmso of long ago"
+    },
+    {
+     "review_key": 347943,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "not helpful for pain relief | I tried this because a friend said they were using DSMO for pain relief. But I have been using magnesium oil. However, not knowing if their pain was worst than mine, I thought I would order it and give it a try. I got no relief from it and returned the cream within 2 days and I have already received a refund."
+    },
+    {
+     "review_key": 382687,
+     "rating": 1,
+     "van_de": [
+      "weak"
+     ],
+     "text": ". | IT is just a cream ..nothing more nothing less"
+    },
+    {
+     "review_key": 386999,
+     "rating": 1,
+     "van_de": [
+      "ineffective",
+      "greasy",
+      "irritation"
+     ],
+     "text": "Disappointed. | I tried this with high hopes that it would ease the pain of my shoulder bursitis. Unfortunately, it didn't do anything at all except grease up my skin and eventually cause a rash. It is thick, oily cream that is worthless. I get more relief from my heating pad and icy/cold gel. Disappointed."
+    },
+    {
+     "review_key": 393968,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Just didn't work for me. | Others may have had success - I just didn't find any relief when using."
+    },
+    {
+     "review_key": 406819,
+     "rating": 1,
+     "van_de": [
+      "safety"
+     ],
+     "text": "Read | Product description that is not shown on the picture: This product is intended for use as a solvent only. The choice of the other process used in the various applications in the sole responsibility of the user. It is unlawful to represent in any way that this product is useful or safe to use for medicinal purposes."
+    },
+    {
+     "review_key": 418356,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Old lady funk | Didn't care for the over powering old lady flower funk coming off this pot of salve."
+    },
+    {
+     "review_key": 424915,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Not all that! | Don't like product. Too tired to send it back. Did not help me."
+    },
+    {
+     "review_key": 425362,
+     "rating": 1,
+     "van_de": [
+      "ineffective",
+      "weak",
+      "return"
+     ],
+     "text": "This stuff is useless | Bought this for neck pain it does nothing. I used DMSO years ago and believe me when you put it on you felt it instantly. This stuff cant possibly be 70% pure. This is why the seller doesn't accept returns. Don't waste you money."
+    },
+    {
+     "review_key": 446267,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "a waste of money | does nothing to alleviate my back pain, a waste of money."
+    },
+    {
+     "review_key": 452419,
+     "rating": 2,
+     "van_de": [
+      "scent",
+      "ineffective"
+     ],
+     "text": "did not live up to the hype | the odor is too strong. used it for back ache. did not seem to work well"
+    },
+    {
+     "review_key": 480306,
+     "rating": 1,
+     "van_de": [
+      "irritation"
+     ],
+     "text": "Very bad | I would not get this cream, used it on my feet as I have pain, washed feet prior and used cream, 3 months later infection under toe cuticle, had my nail removed. Be careful of infections😞"
+    },
+    {
+     "review_key": 489513,
+     "rating": 1,
+     "van_de": [
+      "ineffective",
+      "return"
+     ],
+     "text": "none refundable !!! | used it for a month , 1/3 gone and no improvment in my symptoms on my knee or shoulder, tried to return it and I could not return it! Not eligible !!!"
+    },
+    {
+     "review_key": 493958,
+     "rating": 1,
+     "van_de": [
+      "packaging"
+     ],
+     "text": "Dried up when I recieved it. | Was not able to use. Dried up."
+    },
+    {
+     "review_key": 525578,
+     "rating": 2,
+     "van_de": [],
+     "text": "Two Stars | I don't get what you're supposed to use it for?"
+    },
+    {
+     "review_key": 525837,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Two Stars | No apparent help with my arthritis"
+    },
+    {
+     "review_key": 551596,
+     "rating": 1,
+     "van_de": [
+      "safety",
+      "ineffective"
+     ],
+     "text": "AVOID THIS PRODUCT | What is this product doing on the market? It clearly states on the back of the label that it is intended for use as a solvent only and that it is unlawful to represent in any way that that this product is useful or safe to use for medicinal purposes. So why do you add aloe vera or rose scent to a solvent? The sellers are talking out of both sides of their mouth. It didn't help my pain but I did notice a bad taste in my mouth and a slight amount of nausea. I am sending it back. I am giving it one star only because I have to in order to publish this review."
+    },
+    {
+     "review_key": 552635,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Two Stars | Did nothing for me ! !"
+    },
+    {
+     "review_key": 554598,
+     "rating": 1,
+     "van_de": [
+      "irritation"
+     ],
+     "text": "One Star | NO / broke out in a rash, not sure why."
+    },
+    {
+     "review_key": 557323,
+     "rating": 1,
+     "van_de": [
+      "weak",
+      "ineffective"
+     ],
+     "text": "How weak is it? | I wonder if there is any DMSO in this cream? I have tried it several times for arthritic pain, and not only has it not helped, but I don't get any of the funny, garlicy taste in the mouth that I have had from DMSO in the past"
+    },
+    {
+     "review_key": 563621,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "No help for me. | Didn’t fine it helped me at all. I have severe nerve pain in the knee due to surgery, it was worth a try for the price."
+    },
+    {
+     "review_key": 579516,
+     "rating": 1,
+     "van_de": [
+      "irritation"
+     ],
+     "text": "Don’t use on any part of your body if you have rosacea | I so badly wanted this product to work. I was using it on my fingers. But shortly after applying it to my hands, my face – I have rosacea - started to burn. I thought it was a coincidence but it happened multiple times. The product might be great for somebody who doesn’t have rosacea but I did want to warn anybody who does"
+    },
+    {
+     "review_key": 579517,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Don't waste your money on this product | Product did not work at all. I ended up throwing it in the trash. I was just about to give up on DMSO all together when I decided to purchase a DMSO 99.98% Pharma Grade liquid and just dilute it myself with distilled water. I did a 70% DMSO/30% distilled water split and the product worked wonders. It is everything I expected it to be and more. At first I was afraid that it would be messier but in actuality it dries a lot quicker then putting on a gel or cream."
+    },
+    {
+     "review_key": 579523,
+     "rating": 1,
+     "van_de": [
+      "ineffective",
+      "scent"
+     ],
+     "text": "NO Stars | At the recommendation of a friend who claimed to have had remarkable pain relief and ultimate healing of tendinitis in his hand from using DMSO liquid, I purchased 2 jars of the DMSO creme; one for me and one for a co-worker. Going in, I understood that the manufacturer sells the product solely as a solvent (wink-wink). In fact, it iS a solvent, but because the FDA does not approve DMSO for medicinal/therapeutic applications the manufacturer cannot make such claims. I bought it, hoping it would relieve the pain and inflammation associated with a \"knotted\" muscle in my lower left trapezius. Unfortunately, it did NOTHING. In addition, the chemically-sourced \"rose\" fragrance is irrit"
+    },
+    {
+     "review_key": 579533,
+     "rating": 1,
+     "van_de": [
+      "ineffective",
+      "return"
+     ],
+     "text": "Product does not work! | Would actually give no stars. This product did not work. NOTHING NADA...JUST A WASTE OF MONEY. since it didn't work I put it aside and decided today to return it only to find out I kept it to long for a return."
+    },
+    {
+     "review_key": 579551,
+     "rating": 1,
+     "van_de": [
+      "safety"
+     ],
+     "text": "possibly unsafe | I was concerned by the label: &#34;avoid contact with eyes, skin, clothing&#34; and &#34;intended for use as a solvent only&#34;. According to WebMD: It's important to note that DMSO is POSSIBLY UNSAFE when applied to the skin. There are reports that industrial-grade DMSO is being used for self-treatment of several disease conditions. Industrial-grade DMSO is not of the same quality as the DMSO that is used for drug research purposes since it may contain impurities. DMSO easily penetrates the skin and brings along impurities and other substances that may be hazardous to health. DMSO is LIKELY SAFE when used as a prescription medication. Don't use products that are not presc"
+    },
+    {
+     "review_key": 579592,
+     "rating": 1,
+     "van_de": [],
+     "text": "One Star | Lousy product"
+    },
+    {
+     "review_key": 579596,
+     "rating": 2,
+     "van_de": [
+      "ineffective",
+      "irritation"
+     ],
+     "text": "Not worth the money | Doesn’t help at all. Wore my fingerprints off"
+    },
+    {
+     "review_key": 579615,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Did nothing | Did nothing"
+    },
+    {
+     "review_key": 579622,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "One Star | did not make any difference"
+    },
+    {
+     "review_key": 579631,
+     "rating": 1,
+     "van_de": [
+      "safety",
+      "return"
+     ],
+     "text": "Toxic, Not Eligible For Return | From the label, “May cause skin irritation. Avoid contact with eyes, skin, clothing. Wash thoroughly after handling.” And in bolded letters, “Sold As A Solvent Only.” It would have been nice to have been able to read the label in the picture, even nicer to be able to return this item, marketed for medicinal purposes, but ultimately warns on the label, “It is unlawful to represent in any way that this product is useful or safe to use for medicinal purposes.”"
+    },
+    {
+     "review_key": 579648,
+     "rating": 1,
+     "van_de": [
+      "scent",
+      "ineffective",
+      "return"
+     ],
+     "text": "Yum smell and it doesn’t work I tried | Stinks and no benefits not smelling the 🌹 roses as smell as described about the product And I didn’t find it helping me w pain Either.. wanted send it back ..can’t ? telling ? Yes Don’t stand behind the product ??"
+    },
+    {
+     "review_key": 579659,
+     "rating": 1,
+     "van_de": [
+      "irritation",
+      "return"
+     ],
+     "text": "Tried it a few times & by the time I decided it wasn't good for me | This product gave me a skin rash. Tried it a few times & by the time I decided it wasn't good for me, the return window was closed :("
+    },
+    {
+     "review_key": 579682,
+     "rating": 1,
+     "van_de": [
+      "safety"
+     ],
+     "text": "Not pharmaceutical grade | The back label States: &#34;May Cause skin irritation. Avoid contact with eyes, skin, clothing. Wash thouroughly after handling&#34; and &#34;This product is intended for use as a solvent only. The choice of the other process used in the various applications in the sole responsibility of the user. It is unlawful to represent in any way that this product is useful or safe to use for medicinal purposes.&#34; The front label states &#34;70% DMSO / 30% Aloe Vera in a Cream Base&#34;. I find it misleading, makes me think of &#34;body cream&#34; Why does this produt show up when doing a search for &#34;pharmaceutical grade DMSO&#34; and how can it be &#34;Amazon's Choice"
+    },
+    {
+     "review_key": 579689,
+     "rating": 2,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Two Stars | It didn't do much"
+    }
+   ],
+   "tu_goi_ten": {
+    "ineffective": [
+     "help",
+     "relief",
+     "work",
+     "benefit",
+     "difference",
+     "improv"
+    ],
+    "weak": [
+     "weak",
+     "strong",
+     "pure",
+     "original"
+    ],
+    "scent": [
+     "smell",
+     "scent",
+     "odor",
+     "stink",
+     "fragrance",
+     "rose",
+     "funk"
+    ],
+    "irritation": [
+     "rash",
+     "irritat",
+     "itch",
+     "infection",
+     "burn"
+    ],
+    "safety": [
+     "solvent",
+     "safe",
+     "unsafe",
+     "medicinal",
+     "label",
+     "toxic",
+     "prescription"
+    ],
+    "return": [
+     "return",
+     "refund",
+     "eligible"
+    ],
+    "greasy": [
+     "greasy",
+     "oily",
+     "thick",
+     "grease"
+    ],
+    "packaging": [
+     "lid",
+     "dried",
+     "dry",
+     "leak",
+     "seal"
+    ],
+    "shipping": [
+     "ship",
+     "deliver",
+     "ups"
+    ]
+   }
+  },
+  "B085KXJGHJ": {
+   "van_de": {
+    "grip": "Không kẹp giữ được tóc",
+    "heat_low": "Không nóng hoặc nóng không đều",
+    "heat_high": "Quá nóng, không chỉnh nhiệt",
+    "burn": "Gây bỏng",
+    "handling": "Khó cầm, công tắc dễ tắt",
+    "ineffective": "Không uốn hoặc duỗi được",
+    "hair_damage": "Làm hư hoặc giật tóc",
+    "size": "Quá nhỏ",
+    "quality": "Chất lượng rẻ tiền",
+    "misleading": "Sai mô tả"
+   },
+   "review": [
+    {
+     "review_key": 72189,
+     "rating": 1,
+     "van_de": [
+      "grip"
+     ],
+     "text": "Heats in seconds | Would not close tightly!"
+    },
+    {
+     "review_key": 98643,
+     "rating": 2,
+     "van_de": [
+      "heat_low",
+      "ineffective"
+     ],
+     "text": "A waste of money ! | I used these flatirons for my daughter’s hair. It got her roots good but her actual hair was still frizzy. They do get hot but not hot enough. Definitely not for thick hair. More so for naturally thin or non-frizzy hair. I originally bought them for my vacation coming up but now that I’ve finally used them, there’s no point in bringing them because they won’t get the job done. I honestly want to return them because they’re not good enough for any of our hair in my home. We have no use for them."
+    },
+    {
+     "review_key": 100244,
+     "rating": 2,
+     "van_de": [
+      "handling"
+     ],
+     "text": "Not impressed | I found it hard to hold on to"
+    },
+    {
+     "review_key": 108759,
+     "rating": 1,
+     "van_de": [
+      "grip",
+      "handling"
+     ],
+     "text": "Didn't work for me | I wanted a smaller curling iron for traveling. Unfortunately, the iron was not tight enough to hold my bangs while trying to wrap around the iron. Very awkward to hold on to also. I had to return it."
+    },
+    {
+     "review_key": 119441,
+     "rating": 2,
+     "van_de": [
+      "heat_low"
+     ],
+     "text": "Does not work as expected. | Heats in center. Not the whole wand, so it's difficult to curl without having to go back over the curling or straightening."
+    },
+    {
+     "review_key": 155215,
+     "rating": 1,
+     "van_de": [
+      "heat_low"
+     ],
+     "text": "Waste of money | What I disliked was the fact that I plugged it in and it never heated up."
+    },
+    {
+     "review_key": 160342,
+     "rating": 1,
+     "van_de": [
+      "handling"
+     ],
+     "text": "not for me | too hard to handle"
+    },
+    {
+     "review_key": 162988,
+     "rating": 2,
+     "van_de": [
+      "grip",
+      "burn",
+      "ineffective"
+     ],
+     "text": "Doesn’t hold | Hair slips through. Works a little if holding closed with your hand on the end, but that gets hot. Couldn’t curl with it at all. Might be good for extremely thick heavy hair."
+    },
+    {
+     "review_key": 195300,
+     "rating": 1,
+     "van_de": [
+      "quality"
+     ],
+     "text": "Cheap | Cheap quality iron plates"
+    },
+    {
+     "review_key": 214644,
+     "rating": 2,
+     "van_de": [
+      "handling"
+     ],
+     "text": "Two Stars for heating | This is an ill-constructed hair straightener. The controls are loosely placed where your hand should be on the iron. Do Not Order this one."
+    },
+    {
+     "review_key": 222291,
+     "rating": 1,
+     "van_de": [
+      "burn"
+     ],
+     "text": "burns | burns"
+    },
+    {
+     "review_key": 226723,
+     "rating": 1,
+     "van_de": [
+      "handling"
+     ],
+     "text": "Not a good purchase | Cord does not swivel- gets twisted- on/off switch easily gets accidentally switched off- extremely light"
+    },
+    {
+     "review_key": 255538,
+     "rating": 2,
+     "van_de": [
+      "misleading"
+     ],
+     "text": "Not wireless! | This is listed as a wireless iron. It is not."
+    },
+    {
+     "review_key": 285691,
+     "rating": 1,
+     "van_de": [
+      "handling",
+      "grip"
+     ],
+     "text": "Does not work k as expected. | I’m very disappointed that it did not work as shown in the ad, it’s difficult to hold, it actually snaps on fingers while trying to use and it doesn’t snap on hair as shown. This is why I’m returning it."
+    },
+    {
+     "review_key": 298976,
+     "rating": 1,
+     "van_de": [],
+     "text": "World Traveler 0531 | Excellent size and does an awesome job around edges."
+    },
+    {
+     "review_key": 316332,
+     "rating": 1,
+     "van_de": [
+      "grip"
+     ],
+     "text": "Did not work | Did not work for me. I have short hair. My hair would not stay between the blades. Maybe my hair is too thin to work properly."
+    },
+    {
+     "review_key": 348171,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Useless | Did not curl as the photos portray"
+    },
+    {
+     "review_key": 404909,
+     "rating": 1,
+     "van_de": [
+      "grip"
+     ],
+     "text": "Worthless | Did not hold the hair on the curler at all"
+    },
+    {
+     "review_key": 418808,
+     "rating": 1,
+     "van_de": [
+      "heat_low",
+      "ineffective"
+     ],
+     "text": "It's not what Amazon said it is or will do | It's a terrible product. It doesn't get hot enough and it will not curl hair like it said on Amazon."
+    },
+    {
+     "review_key": 462258,
+     "rating": 1,
+     "van_de": [
+      "handling",
+      "size"
+     ],
+     "text": "It s small | I have a hard time trying to do my hair"
+    },
+    {
+     "review_key": 472684,
+     "rating": 1,
+     "van_de": [
+      "handling"
+     ],
+     "text": "Hard to use. | Every time you turned it in your hand, your thumb turned it off. Annoying."
+    },
+    {
+     "review_key": 507189,
+     "rating": 1,
+     "van_de": [
+      "grip"
+     ],
+     "text": "this will not hold the hair | Didn't like it at all"
+    },
+    {
+     "review_key": 564344,
+     "rating": 2,
+     "van_de": [
+      "heat_high",
+      "hair_damage",
+      "grip"
+     ],
+     "text": "No adjustment for heat...way too hot. | No adjustments for heat. It was so hot, it burned my hair. Also, not enough tension to hold my hair."
+    },
+    {
+     "review_key": 566095,
+     "rating": 1,
+     "van_de": [
+      "grip",
+      "handling"
+     ],
+     "text": "Don't waste your money | Impossible to use by yourself. You can't touch the end to hold your hair in there. So your hair just slips out. Very disappointed. Not any better than a curling iron ."
+    },
+    {
+     "review_key": 574336,
+     "rating": 1,
+     "van_de": [
+      "hair_damage"
+     ],
+     "text": "Did not like | Returned. Dried out hair."
+    },
+    {
+     "review_key": 583664,
+     "rating": 1,
+     "van_de": [
+      "heat_high",
+      "size",
+      "hair_damage"
+     ],
+     "text": "No heat option | Super tiny doesnt have a choose to adjust heat it's either on or off and it pulls my hair really bad when using it."
+    },
+    {
+     "review_key": 608851,
+     "rating": 1,
+     "van_de": [
+      "grip",
+      "burn"
+     ],
+     "text": "Useless | Could not get my hair to stay in the wand. If I held the end like the video shows it would burn my fingers. Can not use product."
+    },
+    {
+     "review_key": 639779,
+     "rating": 1,
+     "van_de": [
+      "heat_low"
+     ],
+     "text": "It didn’t work. | Plugged it in, turned it on, and no heat. Nothing."
+    },
+    {
+     "review_key": 639783,
+     "rating": 1,
+     "van_de": [
+      "size",
+      "burn"
+     ],
+     "text": "Maybe for someone but not for me | Too small and i got burn."
+    }
+   ],
+   "tu_goi_ten": {
+    "grip": [
+     "hold",
+     "slip",
+     "tight",
+     "close",
+     "tension",
+     "stay"
+    ],
+    "heat_low": [
+     "heat",
+     "hot",
+     "warm"
+    ],
+    "heat_high": [
+     "hot",
+     "heat",
+     "adjust"
+    ],
+    "burn": [
+     "burn"
+    ],
+    "handling": [
+     "hard",
+     "handle",
+     "awkward",
+     "switch",
+     "thumb",
+     "cord",
+     "control",
+     "grip"
+    ],
+    "ineffective": [
+     "curl",
+     "straight",
+     "frizz"
+    ],
+    "hair_damage": [
+     "dried",
+     "dry",
+     "pull",
+     "damage"
+    ],
+    "size": [
+     "small",
+     "tiny"
+    ],
+    "quality": [
+     "quality",
+     "cheap"
+    ],
+    "misleading": [
+     "wireless"
+    ]
+   }
+  },
+  "B08B1PR9C7": {
+   "van_de": {
+    "durability": "Không bền, bong hoặc gãy",
+    "hard_use": "Khó dùng",
+    "cure": "Gel không cứng, không khô",
+    "consistency": "Gel đặc, dính, lợn cợn",
+    "allergy": "Dị ứng, chàm",
+    "nail_damage": "Hại móng thật",
+    "fit": "Móng giả không vừa",
+    "color": "Màu không như ảnh",
+    "quality": "Chất lượng kém",
+    "size": "Tuýp nhỏ"
+   },
+   "review": [
+    {
+     "review_key": 40542,
+     "rating": 1,
+     "van_de": [
+      "durability"
+     ],
+     "text": "Don’t Buy | Was not happy with this product at all. They break easy and leaves quiet a bit of product under the nail."
+    },
+    {
+     "review_key": 65453,
+     "rating": 2,
+     "van_de": [
+      "hard_use"
+     ],
+     "text": "Disappointed | I have tried this about 3 times and I am unable to do it. I was trying to find something a little more safe for my nails since they are so thin from years of acrylic nails. But I just can’t master it."
+    },
+    {
+     "review_key": 107019,
+     "rating": 1,
+     "van_de": [
+      "durability",
+      "hard_use"
+     ],
+     "text": "Doesn’t last! | Took forever to do. Didn’t even last a week. Was literally just doing laundry and one popped off within 3 days."
+    },
+    {
+     "review_key": 117543,
+     "rating": 2,
+     "van_de": [
+      "hard_use",
+      "consistency"
+     ],
+     "text": "Polygel is not manageable | The packaging is beautiful and everything inside of it the issue is that the poly is not very manageable and hard for beginners."
+    },
+    {
+     "review_key": 258142,
+     "rating": 1,
+     "van_de": [
+      "nail_damage"
+     ],
+     "text": "Waste of money | I wanted to love this product. Since Covid started nails salon were closed and I wanted to do my own nails. I did a lot of researches before buying this product. I followed all the instructions before using this product. after applying this product on my nails 2 weeks after, they came of with my whole natural nails I had to rush to the emergency room"
+    },
+    {
+     "review_key": 279381,
+     "rating": 1,
+     "van_de": [
+      "consistency",
+      "hard_use",
+      "durability"
+     ],
+     "text": "Doesn’t last | This product is sticky and hard to use. Once you get it formed the finished parody the last two days max. Not worth the money."
+    },
+    {
+     "review_key": 321350,
+     "rating": 1,
+     "van_de": [
+      "hard_use"
+     ],
+     "text": "Hard to use | People on TikTok made this look so easy, so I purchased this and let me tell you, it's harder than it looks. If you don't have any experience with nails, don't even bother with this."
+    },
+    {
+     "review_key": 327888,
+     "rating": 2,
+     "van_de": [],
+     "text": "Not for professional use | I am a nail tech and would never put this product on a client. It would be good for a beginner to learn to form and shape nails on a mannequin. Not for professional use in my opinion."
+    },
+    {
+     "review_key": 337518,
+     "rating": 1,
+     "van_de": [
+      "durability",
+      "hard_use"
+     ],
+     "text": "Waste of time and money | It takes long to do nails and they only last 2 to 3 days if you get lucky waste of time and money"
+    },
+    {
+     "review_key": 338677,
+     "rating": 2,
+     "van_de": [
+      "hard_use",
+      "durability"
+     ],
+     "text": "Not easy for beginners | Extremely hard to figure out. Only lasted 3 days, not 3 weeks. Kind of bummed. Maybe I didn't do them right, I dont know"
+    },
+    {
+     "review_key": 377463,
+     "rating": 1,
+     "van_de": [
+      "color"
+     ],
+     "text": "Eeehhh it’s ok | I’m kinda grossed out by the colors. Not what the picture makes it look like. The colors are very see-through."
+    },
+    {
+     "review_key": 381925,
+     "rating": 2,
+     "van_de": [
+      "hard_use",
+      "consistency"
+     ],
+     "text": "Nope! | Not happy at all. Hard to use and unable to get a good consistency for the nail. Not happy"
+    },
+    {
+     "review_key": 422682,
+     "rating": 1,
+     "van_de": [
+      "durability"
+     ],
+     "text": "They didn’t last not even a whole day | They looked really cute and easy to use buy they came off the next day, it didn’t last a whole day on my nails."
+    },
+    {
+     "review_key": 425105,
+     "rating": 1,
+     "van_de": [
+      "hard_use",
+      "durability"
+     ],
+     "text": "Not great | I went step by step with directions and I bought uv light and everything to do my daughters nails since she is younger and I didnt want to get acrylic. However it wasn't easy and they fell off after 2 days. Don't recommend"
+    },
+    {
+     "review_key": 469023,
+     "rating": 1,
+     "van_de": [
+      "hard_use",
+      "cure",
+      "durability",
+      "consistency"
+     ],
+     "text": "Don't buy | Not easy and way hard to use. Never hardened! And broke off while trying to file. Very sicky!"
+    },
+    {
+     "review_key": 471134,
+     "rating": 2,
+     "van_de": [
+      "allergy"
+     ],
+     "text": "Eczema Sufferers Beware | I have mild eczema, but each of the four four times that I have used this products my eczema went from mild to severe around my fingers. My guess is that the chemicals of the product are not good quality as this never happens when I use other gel products, a UV lamp, or go to the salon."
+    },
+    {
+     "review_key": 487775,
+     "rating": 2,
+     "van_de": [
+      "hard_use",
+      "consistency",
+      "cure",
+      "allergy"
+     ],
+     "text": "Not for beginners! | This set has everything you need and the tools are heavy duty. I am a beginner and it was bery hard to use the poly gel it come out really thick I had to use a lot of the liquid to make it manageable. The clear tips are too skinny so they kept popping up and wouldn’t cure under the light and worst of all...I had a really bad reaction to this some poly gel cure to my finger tips because of how hard it is to use and the chemical made my finger tips peel off! To this day my finger tips peel again after they healed I wasnt sure it was the kit at first but once I tried it again the same thing happened so now I’m sure it was the poly gel kit! And it’s too late to return and ge"
+    },
+    {
+     "review_key": 489044,
+     "rating": 1,
+     "van_de": [
+      "hard_use",
+      "fit"
+     ],
+     "text": "Ummm please think twice before purchasing | This product is the most inconvenient stuff I have ever purchased. It was so not easy to use and literally a waste of money. Bought for my mom and I to use and the pop it’s literally didn’t fit our finger nails and the stuff got everywhere. Worst purchase. Wishing I could get a refund but too late since we used the product. Not a happy customer and I do nails for a living"
+    },
+    {
+     "review_key": 491442,
+     "rating": 2,
+     "van_de": [
+      "cure"
+     ],
+     "text": "White polygel is terrible | Something happened with the white polygel. I could not get it to cure and it was completely soft. I read the other reviews and glad it wasn't just me. I ended up taking it all off the next day because I was literally tearing them off one by one."
+    },
+    {
+     "review_key": 493078,
+     "rating": 1,
+     "van_de": [
+      "cure"
+     ],
+     "text": "Nail Kit Is A Failure! | This kit is trash. DO NOT BUY THIS! It’s a waste of money. The company - Opove - put a message inside the box that says if you write a review for the product and send them a message in social media, that you’ll get a free LED lamp. I did that and they never replied. On top of that annoyance, the gel isn’t great and doesn’t harden. I spent hours trying to get something to work on even 1 of my nails and none of my tries were successful."
+    },
+    {
+     "review_key": 502106,
+     "rating": 1,
+     "van_de": [
+      "quality"
+     ],
+     "text": "Never will buy again | Tried this product and never was so disappointed with the quality of something"
+    },
+    {
+     "review_key": 523750,
+     "rating": 1,
+     "van_de": [
+      "nail_damage",
+      "hard_use"
+     ],
+     "text": "Not for me | It might work for some women’s but definitely not for me . I was Not happy with this product, it was very hard to remove it and It completely destroyed my natural nails and the damage was worst then using acrylic nails."
+    },
+    {
+     "review_key": 523752,
+     "rating": 1,
+     "van_de": [],
+     "text": "Save your money | Save your money"
+    },
+    {
+     "review_key": 523755,
+     "rating": 1,
+     "van_de": [
+      "cure"
+     ],
+     "text": "Not a good kit | Not really happy with it only the clear gel is ok the other ones are bad they didn’t dry at all"
+    },
+    {
+     "review_key": 523783,
+     "rating": 1,
+     "van_de": [],
+     "text": "AmaIng for beginner nail techs | Honestly the first two times I did it came out messed up but as you practice it is so much easier than acrylics .. really happy with this buy !"
+    },
+    {
+     "review_key": 523791,
+     "rating": 1,
+     "van_de": [],
+     "text": "Conocer más el producto | [[VIDEOID:a5d59e2821318fb95b26a8e94b1d6f12]] Fácil"
+    },
+    {
+     "review_key": 523848,
+     "rating": 1,
+     "van_de": [
+      "hard_use",
+      "quality"
+     ],
+     "text": "Don't waste your money | This is my most disappointed shopping. The manicure equipment in the suit is too much, and it is not easy to use at all. It is very hard to use. The six colors ml with me are very low-end. I am very disappointed. This product is really not ideal."
+    },
+    {
+     "review_key": 523860,
+     "rating": 1,
+     "van_de": [
+      "hard_use",
+      "allergy",
+      "quality"
+     ],
+     "text": "It's not recommended at all. There's something wrong with the quality of the product. | The product is inconvenient to use, full of plastic texture, cheating consumers, and seriously inconsistent with the description of the business. I didn't expect to buy such a unreliable product. I was very disappointed when I bought such a unreliable product. After using it, I was all allergic to it, so I couldn't buy it for a second time."
+    },
+    {
+     "review_key": 523893,
+     "rating": 1,
+     "van_de": [
+      "consistency",
+      "durability",
+      "size"
+     ],
+     "text": "Ugh | I am not a fan of this polygel. The white and clear is what I have used so far and the consistency of the white is very gritty and it crumbles when it is filed! The tubed are smaller compared to others and I feel that I could probably use each one maybe twice. Dual forms are great."
+    },
+    {
+     "review_key": 523904,
+     "rating": 1,
+     "van_de": [
+      "cure",
+      "hard_use"
+     ],
+     "text": "It is not as simple as it seems. Fingernails don't get hard, money thrown away | It is not as simple as it seems. Fingernails don't get hard, money thrown away!"
+    },
+    {
+     "review_key": 523916,
+     "rating": 1,
+     "van_de": [
+      "durability"
+     ],
+     "text": "DOES NOT LAST | Easily breaks off, not worth it"
+    },
+    {
+     "review_key": 523941,
+     "rating": 1,
+     "van_de": [
+      "durability",
+      "cure"
+     ],
+     "text": "Easy to practice with but not for long ware. Student student sample kit. | I don’t like this product. It is a soft pollygel. I sculpted nail on forms quite thick and 6 of 10 broke in 3 days of ware. It is easy to work with. The pollygel has a nice slip and is easy to sculpt shape and file. If used with a strong tip, it may hold up. But for sculpture nail on forms, it’s not as ridge and durable as other products I’ve used."
+    },
+    {
+     "review_key": 523948,
+     "rating": 1,
+     "van_de": [
+      "durability",
+      "cure"
+     ],
+     "text": "Don’t buy not worth it | I wanted to give this a shot and see how it would turn out but I did them and not even 5 hours after doing my nails I went to wash the dishes and 3 broke straight in half. They stay pretty soft I wouldn’t recommend them."
+    },
+    {
+     "review_key": 523960,
+     "rating": 1,
+     "van_de": [],
+     "text": "I think that this product shouldn’t be sold ! | Some what easy to use"
+    },
+    {
+     "review_key": 523983,
+     "rating": 1,
+     "van_de": [
+      "hard_use"
+     ],
+     "text": "Not for beginners | Was extremely hard to use"
+    },
+    {
+     "review_key": 523988,
+     "rating": 1,
+     "van_de": [
+      "quality"
+     ],
+     "text": "DONT order it | The gel was bad."
+    },
+    {
+     "review_key": 524014,
+     "rating": 1,
+     "van_de": [],
+     "text": "Don’t get it | This was the worst thing I’ve ever got"
+    },
+    {
+     "review_key": 524052,
+     "rating": 1,
+     "van_de": [],
+     "text": "Awful | Doesn’t work"
+    },
+    {
+     "review_key": 524072,
+     "rating": 2,
+     "van_de": [
+      "durability"
+     ],
+     "text": "Pretty but fall off right away | I was very excited to use this. It takes a bit of practice but you can get very pretty natural looking nails; However, they fall off right away. Did my nails this morning took a shower, later on I scratched my arm and the nail popped right off. I've tried this several different times and followed all the steps, and I still get the same results, 2 days tops and they fall off."
+    },
+    {
+     "review_key": 524112,
+     "rating": 2,
+     "van_de": [
+      "cure",
+      "fit"
+     ],
+     "text": "Polly gel epic Fail | I was so exited too get this and hate it , the poly gel don’t cure nicely it bubbles , the tips are way too thin on nail edge so the side of my natural nail could get cover i had too file down to many thumbnails too be able to cover the entire nail , no Uv light on this particular kit i didn’t care for that since i have my own but definitely will not recommend this Polly kit"
+    },
+    {
+     "review_key": 524125,
+     "rating": 1,
+     "van_de": [
+      "durability",
+      "color",
+      "quality"
+     ],
+     "text": "Chips after 4 days | Not very durable for GEL. And 2 colors are almost identical. The nail appliers crack easy. Not worth the money"
+    },
+    {
+     "review_key": 524143,
+     "rating": 1,
+     "van_de": [
+      "durability",
+      "consistency"
+     ],
+     "text": "Not satisfied 😕 | Gel wouldn't stick to nail form, I had to free hand the gel. Only lasted 2 days before it started to lift."
+    },
+    {
+     "review_key": 524155,
+     "rating": 2,
+     "van_de": [
+      "hard_use",
+      "durability"
+     ],
+     "text": "10 out of 10 would NOT Recommend | This product is not for beginners. At the same time I’m not coordinated at all. If you can get the products to stick and last for more than a day or two I think it would very nice. Packaging is really nice they put a lot of thought into it. You will need an LED mail lamp light. You should also think about a drill tool for nails to use with this product. It would make things go on and last a lot better. I wouldn’t buy again. I just didn’t like it the way I thought it would."
+    },
+    {
+     "review_key": 524157,
+     "rating": 1,
+     "van_de": [],
+     "text": "horrible | horrible"
+    },
+    {
+     "review_key": 524207,
+     "rating": 1,
+     "van_de": [
+      "hard_use",
+      "durability"
+     ],
+     "text": "Waste of money | It’s kinda difficult to use but easy to learn after a few trys but the nail will break or pop off easier , EVEN if you make sure this is no oil on your fingers and put a thick layer"
+    }
+   ],
+   "tu_goi_ten": {
+    "durability": [
+     "last",
+     "break",
+     "broke",
+     "pop",
+     "fall",
+     "lift",
+     "chip",
+     "crack",
+     "durable"
+    ],
+    "hard_use": [
+     "hard",
+     "easy",
+     "difficult",
+     "beginner",
+     "manag",
+     "figure"
+    ],
+    "cure": [
+     "cure",
+     "harden",
+     "dry",
+     "soft"
+    ],
+    "consistency": [
+     "sticky",
+     "thick",
+     "gritty",
+     "consistency",
+     "bubble",
+     "crumble"
+    ],
+    "allergy": [
+     "allerg",
+     "eczema",
+     "reaction",
+     "peel"
+    ],
+    "nail_damage": [
+     "damage",
+     "destroy"
+    ],
+    "fit": [
+     "fit",
+     "skinny",
+     "thin"
+    ],
+    "color": [
+     "color",
+     "colour",
+     "see",
+     "through"
+    ],
+    "quality": [
+     "quality",
+     "cheap"
+    ],
+    "size": [
+     "small"
+    ]
+   }
+  },
+  "B08Q76S3MS": {
+   "van_de": {
+    "not_stick": "Mi không bám, hay bong",
+    "liner_dry": "Bút kẻ bị khô, vón",
+    "liner_bad": "Bút kẻ không hút, đặc, khó kẻ",
+    "stiff": "Mi cứng, dày, không tự nhiên",
+    "missing": "Thiếu phụ kiện",
+    "hard_use": "Khó dùng",
+    "messy": "Bẩn, lem"
+   },
+   "review": [
+    {
+     "review_key": 33768,
+     "rating": 1,
+     "van_de": [
+      "liner_dry"
+     ],
+     "text": "Magnetic Eyeliner came completely dried out | Really disappointed. The lashes are beautiful but the eyeliner is dried out so I can’t use it."
+    },
+    {
+     "review_key": 46457,
+     "rating": 1,
+     "van_de": [
+      "stiff",
+      "liner_bad"
+     ],
+     "text": "Another waste of money | There is nothing \"natural\" about these eyelashes. They are too long, too stiff. I had to trim and trim and trim them and they still look unnatural. The glue simply does not work. I had to use glue from another set of lashes. I couldn't even give them two stars. These will be returned."
+    },
+    {
+     "review_key": 85124,
+     "rating": 1,
+     "van_de": [
+      "not_stick"
+     ],
+     "text": "Don't Waste Your Money! | I used the lashes as directed. These are horrible! They don't lay down (attach) like they are supposed to. I've used 3 other brands of magnetic lashes and I've never had this issue until now, with this brand. I'm returning them!!!"
+    },
+    {
+     "review_key": 111683,
+     "rating": 1,
+     "van_de": [
+      "liner_dry"
+     ],
+     "text": "The liquid is no good. | The liquid was dried out and clumpy. The lashes were pretty."
+    },
+    {
+     "review_key": 191628,
+     "rating": 1,
+     "van_de": [
+      "messy"
+     ],
+     "text": "Too messy | Too messy"
+    },
+    {
+     "review_key": 223418,
+     "rating": 1,
+     "van_de": [
+      "liner_bad"
+     ],
+     "text": "Bad eyeliner but good eyelashes. | The eyeliner that this kit comes with is very thick and globby and very hard to draw a fine line to attach the lashes. Not sure if it's just old or just that terrible."
+    },
+    {
+     "review_key": 300110,
+     "rating": 1,
+     "van_de": [
+      "liner_dry"
+     ],
+     "text": "Buyer beware | This should be 5 stars! The lashes are great and easy to apply and remove, but, buyer beware, both magnetic eyeliners were dried out. I had to buy a different eyeliner just to try these out. Great product if only the eyeliner wasn't unusable!"
+    },
+    {
+     "review_key": 316394,
+     "rating": 2,
+     "van_de": [
+      "stiff",
+      "liner_bad",
+      "not_stick"
+     ],
+     "text": "What a disappointment in these stiff eyelashes - Experienced Eyelash User Here | I've been wearing magnetic eyelashes everyday for over 6 months so I'm pretty experienced. While I love the 10 magnets and think that's the direction all these systems should be headed, this particular set has many problems. First the band is very thick and doesn't bend easily to conform to the eye shape. This would not be that critical if the second problem wasn't so bad. The second is that the magnetic eyeliner is WORTHLESS!!! I love the applicator and was so excited to see the felt tip. It went on easily and smoothly but had no sticking power. I followed directions exactly and ultimately had to use the liner "
+    },
+    {
+     "review_key": 342936,
+     "rating": 1,
+     "van_de": [
+      "not_stick"
+     ],
+     "text": "Terrible | I have brought other magnetic lashes no problem these will not stay on don't waste your money they are terrible"
+    },
+    {
+     "review_key": 349159,
+     "rating": 1,
+     "van_de": [
+      "liner_dry"
+     ],
+     "text": "Wouldn't recommend! | When the package arrived, the magnetic eyeliner was dried up and clumpy! Waste of money!"
+    },
+    {
+     "review_key": 351237,
+     "rating": 1,
+     "van_de": [
+      "liner_bad"
+     ],
+     "text": "The lashes are fine, but the liner… | The liner isn’t magnetic. It’s just glue. I’m tired of Amazon sellers telling bold faced LIES about their “magnetic” liner. If you’ve ever used real magnetic liner you know that it’s not supposed to be thick and sticky and it shouldn’t take long to dry. The lashes are fine, but I can’t with the fake liner."
+    },
+    {
+     "review_key": 389734,
+     "rating": 1,
+     "van_de": [],
+     "text": "Didn’t like at all | Not good"
+    },
+    {
+     "review_key": 396204,
+     "rating": 1,
+     "van_de": [
+      "hard_use",
+      "not_stick",
+      "stiff",
+      "liner_bad"
+     ],
+     "text": "A Big Mess | Eyelashes were so hard to get on and wouldn't stay. The magnetic eyeliner would not apply smoothly. Lashes were stiff and would not curve around eye to stick to eyeliner."
+    },
+    {
+     "review_key": 416127,
+     "rating": 1,
+     "van_de": [
+      "liner_dry"
+     ],
+     "text": "Dried up eyeliner | The eyeliner was totally dried up in both bottles when I unboxed to use."
+    },
+    {
+     "review_key": 453076,
+     "rating": 1,
+     "van_de": [
+      "not_stick",
+      "liner_bad"
+     ],
+     "text": "Lashes do not stick to the liner. | Liner does not work."
+    },
+    {
+     "review_key": 528331,
+     "rating": 2,
+     "van_de": [
+      "liner_bad"
+     ],
+     "text": "Other options that are better | The glue isn’t great"
+    },
+    {
+     "review_key": 532336,
+     "rating": 1,
+     "van_de": [],
+     "text": "Difficult | Used Magnetic lashes for years these are ridiculous and bad"
+    },
+    {
+     "review_key": 555627,
+     "rating": 1,
+     "van_de": [
+      "not_stick"
+     ],
+     "text": "they do not stick | POOR QUALITY!!!!!!"
+    },
+    {
+     "review_key": 575138,
+     "rating": 1,
+     "van_de": [
+      "stiff",
+      "not_stick"
+     ],
+     "text": "I'd give these one star if I could. Don't waste your money.. | I have tried several magnetic lashes. These were the absolute worst, so rigid they kept popping off my eyelids. Tried my reliable liner thinking maybe it was just their liner. Nope! Terrible quality. I have never had that problem with any other sets. Get what you pay for..."
+    },
+    {
+     "review_key": 577978,
+     "rating": 1,
+     "van_de": [
+      "liner_dry"
+     ],
+     "text": "Did not work | Bought this for my daughter for prom. The eyeliner glue was dried out so it didn’t work at all."
+    },
+    {
+     "review_key": 580651,
+     "rating": 1,
+     "van_de": [
+      "missing"
+     ],
+     "text": "Came with a missing lash :/ | I opened the box and one lash wasn’t there"
+    },
+    {
+     "review_key": 585453,
+     "rating": 1,
+     "van_de": [
+      "not_stick"
+     ],
+     "text": "Horrible | Don’t stick at all"
+    },
+    {
+     "review_key": 659697,
+     "rating": 2,
+     "van_de": [
+      "hard_use",
+      "not_stick"
+     ],
+     "text": "Not impressed | They are very hard to use. I kept having to put on the eye liner and lashes wouldn’t stick in the corners at all. And it was windy that day and my eye lashes looked like they were getting ready to take flight."
+    },
+    {
+     "review_key": 659699,
+     "rating": 1,
+     "van_de": [
+      "not_stick"
+     ],
+     "text": "Terrible Product | The magnetic lashes dont stick, I would not purchase this item again."
+    },
+    {
+     "review_key": 659700,
+     "rating": 1,
+     "van_de": [
+      "not_stick",
+      "liner_bad"
+     ],
+     "text": "Liner | Not sure if the liner was old or what but the lashes didn't stick."
+    },
+    {
+     "review_key": 659701,
+     "rating": 1,
+     "van_de": [
+      "missing"
+     ],
+     "text": "Missing item! | Just opened the sealed box and there is an important piece missing!! The application tweezer thingy is NOT INCLUDED!! What the bleep. T-T"
+    },
+    {
+     "review_key": 659703,
+     "rating": 1,
+     "van_de": [
+      "liner_bad",
+      "not_stick"
+     ],
+     "text": "The actually lashes were really nice but the eyeliner absolutely not | The eyeliner took forever to dry and ended up being really sticky and the lashes would not stick good at all"
+    },
+    {
+     "review_key": 659704,
+     "rating": 1,
+     "van_de": [
+      "not_stick"
+     ],
+     "text": "Spend the money on the more expensive brand | They didn't stay on for more than an hour. Then they lifted around the edges"
+    },
+    {
+     "review_key": 659706,
+     "rating": 1,
+     "van_de": [
+      "liner_dry"
+     ],
+     "text": "DO NOT PURCHASE | Horrible!!!! Both tubes of liner were dried up...yes, I shook the tubes until my hand was numb. The lashes were not good quality either. I DO NOT recommend this product!!"
+    },
+    {
+     "review_key": 659707,
+     "rating": 2,
+     "van_de": [
+      "not_stick",
+      "liner_bad"
+     ],
+     "text": "Lashes dont stick | i am not happy with this brand. They do not stick and the liner don't like how it works the lashes don't stick very good."
+    },
+    {
+     "review_key": 659708,
+     "rating": 1,
+     "van_de": [
+      "not_stick",
+      "liner_bad"
+     ],
+     "text": "do not stay in place | Not magnetic, lashes do not stay on. Dont waste your time"
+    }
+   ],
+   "tu_goi_ten": {
+    "not_stick": [
+     "stick",
+     "stay",
+     "attach",
+     "lift",
+     "pop",
+     "lay"
+    ],
+    "liner_dry": [
+     "dry",
+     "dried",
+     "clump"
+    ],
+    "liner_bad": [
+     "liner",
+     "eyeliner",
+     "glue",
+     "magnetic",
+     "sticky"
+    ],
+    "stiff": [
+     "stiff",
+     "rigid",
+     "thick",
+     "unnatural",
+     "long",
+     "band"
+    ],
+    "missing": [
+     "missing",
+     "includ"
+    ],
+    "hard_use": [
+     "hard",
+     "difficult"
+    ],
+    "messy": [
+     "mess"
+    ]
+   }
+  },
+  "B08QVHDDSZ": {
+   "van_de": {
+    "sweat_hot": "Nóng, đổ mồ hôi",
+    "slip": "Không giữ vị trí, trượt",
+    "fit": "Không vừa mặt hoặc khẩu trang",
+    "flimsy": "Mỏng, mềm, không giữ dáng",
+    "sticky": "Dính vào mặt",
+    "uncomfortable": "Khó chịu, đau",
+    "discolor": "Đổi màu",
+    "smell": "Mùi cao su",
+    "quality": "Chất lượng kém"
+   },
+   "review": [
+    {
+     "review_key": 19096,
+     "rating": 2,
+     "van_de": [
+      "sweat_hot",
+      "discolor",
+      "uncomfortable"
+     ],
+     "text": "Not comfortable, discolored quickly. | These made my face even sweatier, and the white one turned a yellowish tint after wearing for 2 days. I don't wear foundation, so it's not like it's just makeup rubbing off."
+    },
+    {
+     "review_key": 19318,
+     "rating": 2,
+     "van_de": [
+      "fit",
+      "slip"
+     ],
+     "text": "Hard to adjust and keep it on. | Yes it is very soft and pliable, but maybe because of it, it didn't fit my face right. The side slits were difficult to use with various masks."
+    },
+    {
+     "review_key": 46046,
+     "rating": 1,
+     "van_de": [
+      "flimsy"
+     ],
+     "text": "Flimsy | Flimsy and cheap won’t buy again"
+    },
+    {
+     "review_key": 89764,
+     "rating": 1,
+     "van_de": [
+      "slip",
+      "uncomfortable"
+     ],
+     "text": "Waste of Money | Purchased this product for use at ComiCon, hoping to be able to have the mask under the costume mask and still breathe. Nope. Product would not stay in place, was very uncomfortable, irritated the skin on the face, kept pulling the mask down which pulled the ear loops tighter which made the ears hurt, and generally were a waste of money. Will not purchase again."
+    },
+    {
+     "review_key": 156092,
+     "rating": 2,
+     "van_de": [
+      "fit",
+      "sticky",
+      "sweat_hot"
+     ],
+     "text": "Stick to Face | I love the idea of these. However, in reality they do not fit all masks. And worst they stick to your face and make you sweat. Disappointed."
+    },
+    {
+     "review_key": 193998,
+     "rating": 2,
+     "van_de": [
+      "flimsy",
+      "slip",
+      "uncomfortable"
+     ],
+     "text": "Too flimsy | This product is flimsy and does not sit on the face on secure the mask properly. Very uncomfortable"
+    },
+    {
+     "review_key": 225045,
+     "rating": 1,
+     "van_de": [
+      "sweat_hot"
+     ],
+     "text": "SPACE BETWEEN MASK | Having space was nice, but they quickly became hot and you began to sweat. Stopped using them after a week. Not worth the money."
+    },
+    {
+     "review_key": 265176,
+     "rating": 1,
+     "van_de": [
+      "sticky",
+      "slip",
+      "uncomfortable"
+     ],
+     "text": "I didn’t recommend this! | Sticks to your face and moves around. Very uncomfortable!!"
+    },
+    {
+     "review_key": 276908,
+     "rating": 1,
+     "van_de": [
+      "sweat_hot",
+      "fit"
+     ],
+     "text": "Just won’t work for me | I haven’t put these to a full test and probably won’t. I should have realized that the silicone will probably make me sweat. But, if also just doesn’t fit right. To get it comfortable on my nose, the bottom lands just below my lip. To get it comfortable on my chin, it moves all over at the top because it’s not on my nose. I checked the pictures again and it seems I should have a better fit. I bought these to avoid my glasses fogging up. I found anti-fog lens wipes that will help much more than these."
+    },
+    {
+     "review_key": 320445,
+     "rating": 1,
+     "van_de": [
+      "flimsy"
+     ],
+     "text": "Just didn't work well for me. | To filmsey would not buy again"
+    },
+    {
+     "review_key": 322602,
+     "rating": 1,
+     "van_de": [
+      "fit"
+     ],
+     "text": "Don't fit | I've tried to use this on several different sized masks and they don't fit on any"
+    },
+    {
+     "review_key": 348219,
+     "rating": 1,
+     "van_de": [
+      "sweat_hot"
+     ],
+     "text": "Not so good | Did not like that it made me sweat!"
+    },
+    {
+     "review_key": 355079,
+     "rating": 1,
+     "van_de": [
+      "smell"
+     ],
+     "text": "Not right for me | I didn’t like the rubber smell"
+    },
+    {
+     "review_key": 359566,
+     "rating": 1,
+     "van_de": [
+      "flimsy",
+      "sticky",
+      "uncomfortable"
+     ],
+     "text": "Zero 🌟 | The silicon does not hold its shape and gets stuck to my nose and cheeks leaving marks. It has a piece that goes over bridge of nose. Making it extremely uncomfortable and painful. Couldn't wear it more than 20 min."
+    },
+    {
+     "review_key": 361903,
+     "rating": 1,
+     "van_de": [
+      "slip"
+     ],
+     "text": "Meh” | Would not buy again. Soft but does not stay in place."
+    },
+    {
+     "review_key": 367929,
+     "rating": 1,
+     "van_de": [],
+     "text": "Wasted money. | Useless."
+    },
+    {
+     "review_key": 380251,
+     "rating": 1,
+     "van_de": [],
+     "text": "Waste of money | Ridiculous"
+    },
+    {
+     "review_key": 381025,
+     "rating": 2,
+     "van_de": [
+      "uncomfortable"
+     ],
+     "text": "Didn't like the feel | Uncomfortable. Had to return"
+    },
+    {
+     "review_key": 392379,
+     "rating": 2,
+     "van_de": [
+      "slip",
+      "sweat_hot"
+     ],
+     "text": "Useful | Like the idea but it does slide down. It also gets sweaty. Works ok for the gym. Easy to clean and sanitize."
+    },
+    {
+     "review_key": 393078,
+     "rating": 1,
+     "van_de": [
+      "flimsy",
+      "sweat_hot"
+     ],
+     "text": "You get what you paid for. I won't do it again! | Flimsy material and made me sweat where it laid against my face. Complete waste of money, won't do it again. Lesson learned."
+    },
+    {
+     "review_key": 452788,
+     "rating": 2,
+     "van_de": [
+      "uncomfortable"
+     ],
+     "text": "Heavy and sticky | Heavy"
+    },
+    {
+     "review_key": 457671,
+     "rating": 1,
+     "van_de": [
+      "sweat_hot"
+     ],
+     "text": "Not worth it | It’s a good concept but you end up sweating more with this on your face"
+    },
+    {
+     "review_key": 466139,
+     "rating": 2,
+     "van_de": [
+      "slip",
+      "fit"
+     ],
+     "text": "Doesn’t fit right. | Does not stay in place, if you move your jaw or talk, it slips up or slips down off your nose. If it goes up, the mask pokes into your eyes. It just doesn’t fit right. I like the idea of having the mask not be right against my mouth."
+    },
+    {
+     "review_key": 489619,
+     "rating": 1,
+     "van_de": [
+      "sweat_hot"
+     ],
+     "text": "Was not happy | Silicon makes my face sweat."
+    },
+    {
+     "review_key": 520457,
+     "rating": 1,
+     "van_de": [
+      "sticky",
+      "sweat_hot"
+     ],
+     "text": "Definately a 1 star product. | This is a product that i would not recommend it stuck to my face due to it being plastic. Alot of sweat. Yuck!"
+    },
+    {
+     "review_key": 527541,
+     "rating": 1,
+     "van_de": [
+      "fit"
+     ],
+     "text": "Disappointing product | I’m amazed that the reviews are good this mask wouldn’t even fit my small face let alone properly go around my ears I’m going out the country & wanted a new mask support for the plan ride all I can say is Don’t pay this product"
+    },
+    {
+     "review_key": 548314,
+     "rating": 1,
+     "van_de": [
+      "sticky",
+      "sweat_hot"
+     ],
+     "text": "Too hot to wear under Mask | I did not like how this stock to my face when it was hot."
+    },
+    {
+     "review_key": 552749,
+     "rating": 1,
+     "van_de": [
+      "sweat_hot",
+      "slip"
+     ],
+     "text": "Its an ok product | They are cold when first put on and since i have to wear a mask for 8 hours a day it does get warm. It also slips down after wearing about an hour"
+    },
+    {
+     "review_key": 576079,
+     "rating": 1,
+     "van_de": [
+      "sweat_hot",
+      "uncomfortable"
+     ],
+     "text": "Uncomfortable | They are Extremely hot"
+    },
+    {
+     "review_key": 578183,
+     "rating": 1,
+     "van_de": [
+      "flimsy"
+     ],
+     "text": "Nope! | It's so plyable that it doesn't pull the mask away. If you have a theme on the mask, it squeezes the ends to where it's not easy to tell what the theme is."
+    },
+    {
+     "review_key": 584262,
+     "rating": 1,
+     "van_de": [
+      "slip"
+     ],
+     "text": "Useless | These are soft but kind of useless. Does not sit in place and makes the mad slide down along with it."
+    },
+    {
+     "review_key": 585500,
+     "rating": 1,
+     "van_de": [
+      "quality"
+     ],
+     "text": "Poor quality | My items arrived misshapen and poorly made. This is not a good item to purchase."
+    },
+    {
+     "review_key": 625302,
+     "rating": 1,
+     "van_de": [
+      "sweat_hot",
+      "uncomfortable"
+     ],
+     "text": "Nope | Too hot. Rubs on your nose. Impossible to talk wearing."
+    },
+    {
+     "review_key": 669759,
+     "rating": 1,
+     "van_de": [
+      "fit"
+     ],
+     "text": "Don’t buy | To big"
+    },
+    {
+     "review_key": 669760,
+     "rating": 1,
+     "van_de": [
+      "sticky",
+      "sweat_hot"
+     ],
+     "text": "It’s not good for summer | It sticks to my face"
+    }
+   ],
+   "tu_goi_ten": {
+    "sweat_hot": [
+     "sweat",
+     "hot",
+     "warm",
+     "heat"
+    ],
+    "slip": [
+     "slip",
+     "slide",
+     "stay",
+     "place",
+     "move"
+    ],
+    "fit": [
+     "fit",
+     "size",
+     "big",
+     "small"
+    ],
+    "flimsy": [
+     "flimsy",
+     "soft",
+     "shape",
+     "pliable",
+     "plyable"
+    ],
+    "sticky": [
+     "stick",
+     "stuck"
+    ],
+    "uncomfortable": [
+     "uncomfortable",
+     "comfortable",
+     "pain",
+     "hurt",
+     "rub",
+     "heavy"
+    ],
+    "discolor": [
+     "yellow",
+     "discolor"
+    ],
+    "smell": [
+     "smell",
+     "rubber"
+    ],
+    "quality": [
+     "quality",
+     "misshapen"
+    ]
+   }
+  },
+  "B07T96KT58": {
+   "van_de": {
+    "broke_stop": "Hỏng, ngừng chạy sau thời gian ngắn",
+    "buttons": "Nút bấm, chế độ khó dùng",
+    "lid": "Khó mở, đóng nắp",
+    "leak": "Rò, đổ nước",
+    "noise": "Ồn",
+    "small": "Nhỏ, ít nước, chạy ngắn",
+    "mist": "Phun sương yếu hoặc không phun",
+    "cheap": "Vỏ nhựa rẻ, mỏng",
+    "fire": "Bốc cháy",
+    "light": "Đèn quá sáng"
+   },
+   "tu_goi_ten": {
+    "broke_stop": [
+     "stop",
+     "work",
+     "last",
+     "die",
+     "broke",
+     "dead",
+     "turn"
+    ],
+    "buttons": [
+     "button",
+     "sleep",
+     "mode"
+    ],
+    "lid": [
+     "lid",
+     "open",
+     "close",
+     "twist"
+    ],
+    "leak": [
+     "leak",
+     "spill"
+    ],
+    "noise": [
+     "noise",
+     "noisy",
+     "loud",
+     "hum",
+     "beep",
+     "quiet"
+    ],
+    "small": [
+     "small",
+     "tiny",
+     "water",
+     "hold",
+     "run"
+    ],
+    "mist": [
+     "mist",
+     "steam",
+     "fragrant"
+    ],
+    "cheap": [
+     "cheap",
+     "flimsy",
+     "plastic",
+     "brittle"
+    ],
+    "fire": [
+     "fire",
+     "smoke"
+    ],
+    "light": [
+     "light",
+     "bright"
+    ]
+   },
+   "kiem_tra_doc_lap": true,
+   "review": [
+    {
+     "review_key": 18274,
+     "rating": 1,
+     "van_de": [
+      "buttons"
+     ],
+     "text": "Sadly it doesn't function | Buttons don't work consistently, I have to press each one 5 or 6 times to the light and mist to work. The sleep button turns it all off."
+    },
+    {
+     "review_key": 24852,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Doesn't last | Only lasted about a year. Just not worth it"
+    },
+    {
+     "review_key": 64414,
+     "rating": 1,
+     "van_de": [
+      "buttons"
+     ],
+     "text": "I have an older version from the same company ( 2 buttons) that was a lot better. | The older version ( 2 buttons) it had a red/green/off light to define off constantly on or intermittent. The light button would cycle through the lights to select any of them and / or rotate through them. very simple and it worked good. this one has a sleep button that doesn't seem to do anything and its either constantly on or off. No light to let you know. One other thing the old one turned the light off when it was empty, and this one stays on even when empty. buy the old one if you can. This one cost $3 mor"
+    },
+    {
+     "review_key": 83351,
+     "rating": 1,
+     "van_de": [
+      "broke_stop",
+      "buttons",
+      "lid"
+     ],
+     "text": "Not worth it. | Stopped working after a month of use. Would never enter sleep mode, base became sticky and couldn't lock the top on, I suspect this is from the base heating up I tried to clean it but to no avail."
+    },
+    {
+     "review_key": 100216,
+     "rating": 1,
+     "van_de": [
+      "lid"
+     ],
+     "text": "Closing the lid | How do you close the lid???? I fight with closing the lid as it will not twist and turn to close lid and when it finally does click into place, you can not open it!! How do you contact the company??????????"
+    },
+    {
+     "review_key": 130028,
+     "rating": 2,
+     "van_de": [
+      "lid",
+      "cheap"
+     ],
+     "text": "Too flimsy | This product is very akward to open and close. Clumsy and flimsy. Go for a larger more substantial unit."
+    },
+    {
+     "review_key": 130553,
+     "rating": 2,
+     "van_de": [
+      "mist",
+      "lid"
+     ],
+     "text": "Worked for a minute | I. Opened this item and plugged it in with water and oil. It was closed per instructions and I could not get the color or mist to come on. After 15 minutes I played with twisting and twisting it off center turned on the mist and color. I moved it to my bedroom and the mist did not come on with the twisting off center this time. Want to return it and purchase a better quality."
+    },
+    {
+     "review_key": 136598,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Does not work | Stopped working after a couple of weeks."
+    },
+    {
+     "review_key": 139987,
+     "rating": 1,
+     "van_de": [
+      "fire"
+     ],
+     "text": "caught fire | Used this a hand full of times in my bedroom for sleep. My daughter walked by the room just as my smoke alarm went off. I have four of these. Getting rid of them all."
+    },
+    {
+     "review_key": 155640,
+     "rating": 1,
+     "van_de": [
+      "small"
+     ],
+     "text": "Waste of money | This diffuser is small and useless. Nothing like it is described in ad. I would never have bought this is I had know how small it is. It takes very little water and don't run long at all. Save your money !!"
+    },
+    {
+     "review_key": 189310,
+     "rating": 1,
+     "van_de": [
+      "broke_stop",
+      "cheap",
+      "buttons"
+     ],
+     "text": "Don't waist your money. | This held up at least 2 weeks. Then all the plastic parts started breaking up. Brittle plastic disease! Useless and very difficult to use, tiny buttons."
+    },
+    {
+     "review_key": 198636,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Worked on the first day, after which, nothing. | Doesn't work"
+    },
+    {
+     "review_key": 203240,
+     "rating": 1,
+     "van_de": [
+      "noise",
+      "mist"
+     ],
+     "text": "High hopes, big disappointment | I have the 2nd gen version in my daughter’s room and love it, it’s small but mighty. I thought the newer 3rd gen version would be more awesome so when the 300 ml version in my room bit the dust I bought it. Disappointed and will be returning. Supposed to be more quiet but is actually louder than it’s predecessor. And the noise is a different sound, annoying not calming. The mist is also not nearly as strong or fragrant as the older version."
+    },
+    {
+     "review_key": 219748,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Stop working | Not worth the money stop working after 2 months of use."
+    },
+    {
+     "review_key": 313350,
+     "rating": 1,
+     "van_de": [
+      "leak"
+     ],
+     "text": "Leaking all over the place after 2 months of light use! Can't recommend | I purchased this diffuser 2 months ago to replace a similar one that a grandchild wanted for her room. Well...what a difference! This one was just lightly used, always on a stable surface. Yesterday I noticed that there was water all over the dresser it was on. The little tank completely emptied after just a few minutes. Thinking it was a fluke, I filled it again (after moving it to the kitchen counter) and it leaked again. It's now useless. After 2 months? I don't even know how to contact the seller to ask for a replace"
+    },
+    {
+     "review_key": 313723,
+     "rating": 1,
+     "van_de": [
+      "noise"
+     ],
+     "text": "too noisy | This had an annoying hum too it. Returned it and bought a Vic-tsing which was much quieter."
+    },
+    {
+     "review_key": 375523,
+     "rating": 1,
+     "van_de": [
+      "broke_stop",
+      "mist"
+     ],
+     "text": "only worked once | worked fine the first time,now it is only a night light"
+    },
+    {
+     "review_key": 379996,
+     "rating": 1,
+     "van_de": [],
+     "text": "It’s compact, easy and nice color lights | I like that it’s compact I would prefer a longer cord"
+    },
+    {
+     "review_key": 393377,
+     "rating": 1,
+     "van_de": [
+      "broke_stop",
+      "mist"
+     ],
+     "text": "Died after 11 weeks use | This worked great until it stopped defusing after 11 weeks. I cleaned it thoroughly, let it dry out for 48 hours, and although it is bubbling, no mist comes out. Can't return now. Waste of money."
+    },
+    {
+     "review_key": 406957,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Stopped working after a week | Stopped working after a week I have bought several diffent ones. This was by far the worse"
+    },
+    {
+     "review_key": 429278,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Malo | No funciona. Mal artículo. Dinero tirado a la basura"
+    },
+    {
+     "review_key": 477134,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Wouldn’t recommend. | Used it twice. Doesn’t turn on anymore. Didn’t even last a week. Would not recommend buying this one."
+    },
+    {
+     "review_key": 478817,
+     "rating": 1,
+     "van_de": [
+      "mist",
+      "small"
+     ],
+     "text": "The instructions say that it last working more than 6 hours, and it doesn't... | I didn't like it, I have to buy another one, the diffuser sends out a lot of steam and it doesn't go up but to the side ... I've had other diffusers and I am going to spend money in the same brand I bough last year in Australia... I wanted to save some money and spend less and I am so dissappointed .... One never should save when you know an specific thing that really has worked for you..."
+    },
+    {
+     "review_key": 515749,
+     "rating": 1,
+     "van_de": [
+      "broke_stop",
+      "mist"
+     ],
+     "text": "Not worth it | Loved it but it stopped misting after a bunch of uses. Only had it 2weeks. Decided to return but I guess I missed the return date by a day. Not worth the it to waste money"
+    },
+    {
+     "review_key": 552041,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Not a good quality | The product don’t last long you’ll be lucky is it last a month"
+    },
+    {
+     "review_key": 565172,
+     "rating": 2,
+     "van_de": [
+      "cheap",
+      "light",
+      "noise"
+     ],
+     "text": "It looks and feels cheap | I love the InnoGear diffuser plus bluetooth speaker I bought years ago and I'm still using it. It's so disappointing that they don't make decent quality diffusers anymore. This one is cheap but they could've use a better plastic. It looks and feels super cheap. The light is ridiculously bright and why do they need to make the buttons beep? That's just tacky. Also, the power socket is on the bottom, not on the side like the old model InnoGear diffuser I currently have. If you really want to buy a cheap one to put in your living room, this one is ok, but it's sad that "
+    },
+    {
+     "review_key": 590112,
+     "rating": 2,
+     "van_de": [
+      "lid",
+      "leak",
+      "small"
+     ],
+     "text": "Difficult | Too hard to open without spills. Doesn't hold enough water. Works fine but it's a pain."
+    },
+    {
+     "review_key": 595355,
+     "rating": 2,
+     "van_de": [
+      "broke_stop",
+      "small"
+     ],
+     "text": "Wouldn’t recommend | Ordered 2 of these, have trouble getting them to come on at times. Think they might be better for a very very very small room. Not what is advertised. Would not buy again."
+    },
+    {
+     "review_key": 675518,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Cheap | Didn't work at all"
+    },
+    {
+     "review_key": 675520,
+     "rating": 1,
+     "van_de": [
+      "broke_stop"
+     ],
+     "text": "Your lucky if works for a week, ZERO RESULTS in returning it......... | Didn't even work for a week"
+    },
+    {
+     "review_key": 675524,
+     "rating": 2,
+     "van_de": [
+      "mist",
+      "broke_stop"
+     ],
+     "text": "Don't work | Stop misting after 2 days"
+    },
+    {
+     "review_key": 675527,
+     "rating": 1,
+     "van_de": [],
+     "text": "Not worthy | This was not worth the wait"
+    }
+   ]
+  },
+  "B0B1LZ7ZSK": {
+   "van_de": {
+    "scent": "Mùi khó chịu, sai mùi vani",
+    "ineffective": "Không khử mùi, không lâu như quảng cáo",
+    "rash": "Kích ứng, phát ban, ngứa",
+    "price": "Giá đắt",
+    "texture": "Vón, để lại màng",
+    "shipping": "Giao hàng chậm"
+   },
+   "tu_goi_ten": {
+    "scent": [
+     "smell",
+     "scent",
+     "stink",
+     "vanilla",
+     "fragrance",
+     "rotten",
+     "gross"
+    ],
+    "ineffective": [
+     "work",
+     "last",
+     "hour",
+     "odor",
+     "bo",
+     "protection"
+    ],
+    "rash": [
+     "rash",
+     "itch",
+     "irritat",
+     "allerg",
+     "reaction",
+     "red",
+     "break"
+    ],
+    "price": [
+     "price",
+     "expensive",
+     "overpriced"
+    ],
+    "texture": [
+     "clump",
+     "film"
+    ],
+    "shipping": [
+     "deliver",
+     "ship"
+    ]
+   },
+   "kiem_tra_doc_lap": true,
+   "review": [
+    {
+     "review_key": 11022,
+     "rating": 1,
+     "van_de": [
+      "scent",
+      "ineffective",
+      "rash"
+     ],
+     "text": "Awful product | The after odor was horrendous, smelt worse than before I showed. I itched all day as well. Will never buy again"
+    },
+    {
+     "review_key": 30775,
+     "rating": 2,
+     "van_de": [
+      "scent",
+      "ineffective"
+     ],
+     "text": "Sadly doesn’t work for me | Not a fan of the scent even though I like the vanilla scent for Native brand. It just doesn’t work. Native may be the only clean brand that works almost all day for me."
+    },
+    {
+     "review_key": 62870,
+     "rating": 2,
+     "van_de": [
+      "scent",
+      "ineffective",
+      "price"
+     ],
+     "text": "Buyer beware, it might be too good to be true | Fragrance is not clear, heavy scent of crème or lotion but nut the actual fragrance. Must reapply to be able to skip a shower. Too expensive for the actual product. I bought all components, soap, deodorant, wash, wipes. They are all disappointing."
+    },
+    {
+     "review_key": 69747,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Nix on the Warm Vsnilla! | I thought that the Warm Vanilla would be a safe scent to try, but it smells awful! It has a vinegary scent and I won’t be able to use it,"
+    },
+    {
+     "review_key": 71603,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "This lotion smells awful! | I really, really wanted to like this stuff. I have seen so many commercials for it and was hoping for success. I cannot get past the smell of the lotion. I’m a big fan of vanilla scented items but this stuff smells like vanilla scented poop. Wish I could return it but it’s already open."
+    },
+    {
+     "review_key": 98435,
+     "rating": 1,
+     "van_de": [
+      "scent",
+      "texture"
+     ],
+     "text": "What happened?! | Yeah this is weird but I got the vanilla and put some in armpits and under boob after a shower and the vanilla switched over to smell like a wet dog. Could be it does not mix with me but I had to reshower and it leaves a film that is hard to remove."
+    },
+    {
+     "review_key": 103958,
+     "rating": 1,
+     "van_de": [
+      "price",
+      "scent"
+     ],
+     "text": "I payed way too much for a product that doesn’t smell like vanilla | I did not like the price ,I did not like the fact there was no scent . When the product said warm vanilla. I give this a one star. Not a good value for the money."
+    },
+    {
+     "review_key": 106039,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "You come out smelling worse. | The scent of the vanilla was rotten."
+    },
+    {
+     "review_key": 119262,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "This smells stink | The smell is so stink"
+    },
+    {
+     "review_key": 190104,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Warm Vanilla Smells Like Pooh | Bought the Warm Vanilla for my daughter and she and I agree it smells worse than BO! Will have to try another scent."
+    },
+    {
+     "review_key": 192811,
+     "rating": 1,
+     "van_de": [
+      "ineffective",
+      "price"
+     ],
+     "text": "Don’t notice much difference | Don’t notice a difference in comparison to dove deodorant other than it’s overpriced"
+    },
+    {
+     "review_key": 229719,
+     "rating": 2,
+     "van_de": [
+      "scent",
+      "ineffective"
+     ],
+     "text": "Warm vanilla isn’t a fresh scent | If you’d like to smell like baked goods, this is for you. It doesn’t last 12 hours, let alone 72, in summer, but, in Fall and Winter, it may and might be nice. I will say that I tried to cancel this order within hours and got a response that ‘it was picked and packed’. Be sure that you want it!! And be aware that both the products I bought contain caffeine. I’m hypersensitive and wasn’t and was unpleasantly surprised."
+    },
+    {
+     "review_key": 232373,
+     "rating": 1,
+     "van_de": [
+      "rash"
+     ],
+     "text": "Teen with smelly pits | Edit: My teen used the product and it WAS great but he developed a rash. I contacted Lume and blamed my teen for using “too much product”. So my teen began to use minimal amounts but he continued to get rash. In fact the rash became so bad we had to call the dermatologist. So from loving the product to getting rash and now steroids from dermatology. He was on steroids for at least two weeks. The armpits healed completely and was informed that in fact the product is the cause from dermatologist. I informed Lume again for a refund but they refused. My first complaint to l"
+    },
+    {
+     "review_key": 242960,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Disappointed | I had BO more than I ever have. My husband said, \"I've never smelt BO on you.\" He did last night after I complained about this product not working. I wanted it to work. I tried both solid & cream. Scent of vanilla was good until it mixed with BO."
+    },
+    {
+     "review_key": 248408,
+     "rating": 1,
+     "van_de": [
+      "rash"
+     ],
+     "text": "I do NOT have sensitive skin, but had an Allergic reaction! | I do not have sensitive skin, I rarely have reactions to anything, except deodorant. My skin has been abused and mistreated and is like leather. After being allergic to Schmidts, and not having luck with any other natural deodorant working, I was hoping Lume was a win. Sadly, I have the same terrible itching and redness that I did with Schmidts. Smells delightful! Worked pretty well! Be aware if you have sensitive skin. :("
+    },
+    {
+     "review_key": 353290,
+     "rating": 1,
+     "van_de": [
+      "rash"
+     ],
+     "text": "Too strong for my skin | Bad rash after using, thought I was gonna like it until I started sweating and itching. Bad reaction."
+    },
+    {
+     "review_key": 356709,
+     "rating": 1,
+     "van_de": [
+      "texture",
+      "scent"
+     ],
+     "text": "Not Good | All this stuff did was clump up. The smell was awful also."
+    },
+    {
+     "review_key": 357568,
+     "rating": 1,
+     "van_de": [
+      "scent",
+      "ineffective"
+     ],
+     "text": "Didn’t work for me! | This stuff smells bad and it didn’t last even 8 hours. Very disappointing!"
+    },
+    {
+     "review_key": 368675,
+     "rating": 2,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Don't Like The Vanilla Scent | Honestly, this product does work, but there is something with the vanilla fragrance that makes me have a worse odor than I normally experience. Just saying, it is not a nice smell, to begin with."
+    },
+    {
+     "review_key": 391521,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Not as advertised | This product not only doesn’t do what it’s claimed to do (block odor), but it actually makes me musty! I have NEVER had an issue with underarm odor until I tried this product. It is definitely not for everyone!"
+    },
+    {
+     "review_key": 399795,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Don't like this | This product scent of vanilla stinks. It's horrible. I wish i could return it. I have not tried the other scents. But the commercials oversell the products."
+    },
+    {
+     "review_key": 400307,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Stinks worse then B.O. | Stinks"
+    },
+    {
+     "review_key": 405945,
+     "rating": 2,
+     "van_de": [
+      "ineffective",
+      "price"
+     ],
+     "text": "Doesn't live up to the hype | This product does not work, forget about days of protection it barely works for hours. It is extremely overpriced and I won't be buying this brand again. I will stick to my Pretty Frank."
+    },
+    {
+     "review_key": 416834,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "New formula doesn’t work | The last batch I ordered was amazing. This one doesn’t work AT ALL! Within an hour I smell worse than if I had nothing on. It’s ruined a couple of shirts as I can’t get the odor out! This was previously the only deodorant that worked and didn’t make me bleed from irritation, but this batch is useless. Waste of money!"
+    },
+    {
+     "review_key": 469437,
+     "rating": 1,
+     "van_de": [
+      "rash"
+     ],
+     "text": "It broke my wife out | My wife of sensitive skin it broke her out"
+    },
+    {
+     "review_key": 484583,
+     "rating": 2,
+     "van_de": [
+      "ineffective",
+      "price",
+      "scent"
+     ],
+     "text": "It Smells Great, but Does't Work as It Claims | I actually bought Lume off of the website. The vanilla smells lovely, but it does not work for 72 hours or for 48 hours on me. It was very expensive and I was very disappointed when I bought it. I also got a pack with the deodorant lotion with sage and I do not like the smell at all (also, it did not last 24 hours on me). I am very disappointed I bought Lume and wish I could get my money back for it. I don't know how to returns work on Amazon, but the customer dissatisfaction policy isn't the best either, so make sure you know what you're getting"
+    },
+    {
+     "review_key": 524936,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "OK if you want to replace one terrible stink for another terrible stink!!! | Using this product as advertised, I found it to be offensive rather than helpful!!! In other words, it smells worse than my original B O!!!"
+    },
+    {
+     "review_key": 544766,
+     "rating": 1,
+     "van_de": [
+      "shipping"
+     ],
+     "text": "Not worth the wait | The product is ok but took to long for it to be delivered it took 3 weeks to get may be good but they need to do something about deliver time"
+    },
+    {
+     "review_key": 575745,
+     "rating": 1,
+     "van_de": [
+      "ineffective",
+      "scent"
+     ],
+     "text": "Doesn’t work anymore | It worked the first 2 weeks now the deodorant doesn’t work at all. I wish it kept working 😔. The vanilla scent smells like playdoh instead of vanilla."
+    },
+    {
+     "review_key": 593811,
+     "rating": 1,
+     "van_de": [
+      "ineffective"
+     ],
+     "text": "Even my grandson said I stunk! | Showered in the morning. Applied my Vanilla Lume. Loaded up the car heading home from Florida. A few hours later, I raised my arm to adjust my seat belt and my 5-year old grandson asked, “Grandma , did you puke in your pants?” Which elicited laughter from all. Sadly though, he was correct The smell emanating from my armpits was a combination of rotten onions and yeasty BO! I still love my grandson BUT not Lume."
+    },
+    {
+     "review_key": 616482,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Vanilla scent is gross | The scent of this is musty and I can’t get past it. It is such a bummer. I was so excited to try this brand and I will probably just be tossing the product altogether."
+    },
+    {
+     "review_key": 657449,
+     "rating": 2,
+     "van_de": [
+      "price",
+      "ineffective"
+     ],
+     "text": "Too expensive and does not last 72 hours as commercial on T.V. says | Too expensive and does not work for 72 hours as advertised"
+    },
+    {
+     "review_key": 677742,
+     "rating": 2,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Smells awful | After all the positive reviews and truly wanting this to work I am disappointed. Complete waste of money. I got the vanilla scent in the deodorant stick and cream hoping for a subtle fragrance that wouldn’t overwhelm or clash with other fragrances knowing I use body and skin lotions periodically. The scent is not subtle and it is NOT pleasant AT ALL. I actually think it smells worse the longer it is on my body and sits on warm skin. Great idea but something is way off for me."
+    },
+    {
+     "review_key": 677743,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Scent smells horrible | Let's just say the smell of the lotion smells worse than what I was trying to cover up!"
+    },
+    {
+     "review_key": 677744,
+     "rating": 1,
+     "van_de": [
+      "scent",
+      "rash"
+     ],
+     "text": "Vanilla is not the one to get! If you get this! | Vanilla smell, I did not like at all! I had knots under my arms!"
+    },
+    {
+     "review_key": 677745,
+     "rating": 1,
+     "van_de": [
+      "scent"
+     ],
+     "text": "Scent and quality | I was very excited to try this product after all the ads I’ve seen. But it was definitely a disappointment. It smelled (both the deodorant and the cream) very old and rotten. I’d like to think it was a delivery issue and the package was not delivered in a proper way and so it got to sit somewhere with a high temperature for a while before it was delivered to me (it’s just my thought and I could be wrong). So when I opened it, instead of smelling a nice warm vanilla scent, it was disgusting and smelled like rotten potatoes. It was my first time trying this product so either "
+    },
+    {
+     "review_key": 677746,
+     "rating": 2,
+     "van_de": [
+      "scent"
+     ],
+     "text": "I used it once and never again | Smells like burnt plastic"
+    },
+    {
+     "review_key": 677747,
+     "rating": 2,
+     "van_de": [],
+     "text": "Do not use when flying | Was at airport when scan it show up as medal the I pulled aside and frisked I embarrassed"
+    }
+   ]
+  }
+ }
+}

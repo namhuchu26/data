@@ -1041,11 +1041,11 @@ const simProduct = $("#sim-product");
 
 function drawScenario() {
   if (!simAnalysis) return;
-  const { positive, total, negative_groups } = simAnalysis;
-  const selection = $$("#sim-aspects input:checked").reduce((mask, input) => mask | Number(input.value), 0);
+  const { positive, total, negative_reviews } = simAnalysis;
+  const terms = new Set($$("#sim-discovered input:checked").map((input) => Number(input.value)));
   const conversion = Number($("#sim-conversion").value);
-  const affected = negative_groups.reduce((count, group) =>
-    count + ((selection & group.mask) ? group.reviews : 0), 0);
+  // Each 1–2★ review counts once, however many of the selected problems it mentions.
+  const affected = negative_reviews.reduce((count, r) => count + (r.terms.some((t) => terms.has(t)) ? 1 : 0), 0);
   const before = 100 * positive / total;
   const improvement = conversion * affected / total;
   const after = before + improvement;
@@ -1062,25 +1062,40 @@ function drawScenario() {
       <progress max="100" value="${value}" aria-label="${label}"></progress><span>${fmt.pct(value)}</span></div>`).join("");
 }
 
+function renderDiscovered(data) {
+  const box = $("#sim-discovered");
+  if (data.status === "insufficient") {
+    box.innerHTML = `<p class="muted">Sản phẩm có ${fmt.int(data.negative)} review 1–2 sao, cần ít nhất
+      ${fmt.int(data.min_negative)} review 1–2 sao (và có review 4–5 sao) để tìm vấn đề.</p>`;
+    return;
+  }
+  if (!data.terms.length) {
+    box.innerHTML = '<p class="muted">Không có từ nào xuất hiện ở review 1–2 sao nhiều hơn hẳn review 4–5 sao.</p>';
+    return;
+  }
+  box.innerHTML = `<table class="table"><thead><tr><th>Cách khách viết</th><th>Review 1–2 sao chứa</th>
+    <th>Review 4–5 sao chứa</th><th>Gấp</th><th>Mức tăng nếu chuyển 100%</th><th>Ví dụ review 1–2 sao</th></tr></thead>
+    <tbody>${data.terms.map((t) => `<tr><td><label style="white-space:nowrap"><input type="checkbox" value="${t.id}">
+      ${t.phrases.map((x) => `“${esc(x)}”`).join(", ")}</label>
+      <div class="muted small">cụm đã làm sạch: ${esc(t.term)}</div></td>
+    <td>${fmt.int(t.negative)}</td><td>${fmt.int(t.positive)}</td><td>${fmt.dec(t.ratio, 1)}×</td>
+    <td>+${fmt.dec(100 * t.negative / data.total, 2)} đpt</td>
+    <td class="small">${t.examples.map((e) => `“${esc(e)}”`).join("<br>")}</td></tr>`).join("")}</tbody></table>`;
+}
+
 function renderSimulator(data) {
-  const aspectRows = data.aspects.map((a) => `<tr><td><label>
-    <input type="checkbox" value="${a.mask}" ${a.negative ? "" : "disabled"}> ${esc(a.title)}</label></td>
-    <td>${fmt.int(a.mentions)}</td><td>${fmt.int(a.negative)}</td>
-    <td>+${fmt.dec(100 * a.negative / data.total, 2)} đpt</td></tr>`).join("");
-  $("#sim-aspects").innerHTML = `<table class="table"><thead><tr>
-    <th>Vấn đề</th><th>Review khớp từ khóa</th><th>Trong đó 1–2 sao</th><th>Mức tăng nếu chuyển 100%</th>
-    </tr></thead><tbody>${aspectRows}</tbody></table>`;
+  renderDiscovered(data);
   $("#sim-rules").innerHTML = data.rules.length ? `<table class="table"><thead><tr>
     <th>Vấn đề xuất hiện cùng lúc</th><th>Review khớp luật</th><th>Support</th><th>Confidence</th><th>Lift</th>
-    </tr></thead><tbody>${data.rules.map((r) => `<tr><td>${r.aspects.map(esc).join(" + ")} → 1–2 sao</td>
+    </tr></thead><tbody>${data.rules.map((r) => `<tr><td>${r.aspects.map((x) => `“${esc(x)}”`).join(" + ")} → 1–2 sao</td>
     <td>${fmt.int(r.joint)}/${fmt.int(r.antecedent)}</td><td>${fmt.pct(100 * r.support, 2)}</td>
     <td>${fmt.pct(100 * r.confidence)}</td><td>${fmt.dec(r.lift, 2)}×</td></tr>`).join("")}</tbody></table>`
     : '<p class="muted">Chưa đủ review để tạo luật kết hợp cho sản phẩm này.</p>';
   $("#sim-model").innerHTML = data.coefficients.length ? `<table class="table"><thead><tr>
-    <th>Khía cạnh</th><th>Hệ số log-odds</th><th>Tỷ số odds</th></tr></thead>
-    <tbody>${data.coefficients.map((r) => `<tr><td>${esc(r.title)}</td>
+    <th>Vấn đề</th><th>Hệ số log-odds</th><th>Tỷ số odds</th></tr></thead>
+    <tbody>${data.coefficients.map((r) => `<tr><td>“${esc(r.title)}”</td>
     <td>${fmt.dec(r.coefficient, 3)}</td><td>${fmt.dec(Math.exp(r.coefficient), 2)}×</td></tr>`).join("")}</tbody></table>`
-    : '<p class="muted">Chưa đủ dữ liệu ở cả hai lớp hoặc chưa có khía cạnh đủ mẫu để khớp mô hình.</p>';
+    : '<p class="muted">Chưa đủ dữ liệu ở cả hai lớp hoặc chưa có vấn đề đủ mẫu để khớp mô hình.</p>';
   drawScenario();
 }
 
@@ -1141,7 +1156,7 @@ TABS.simulator = {
 };
 $("#sim-search-form").onsubmit = (event) => { event.preventDefault(); searchSimulatorProducts(); };
 simProduct.onchange = analyseSimulatorProduct;
-$("#sim-aspects").onchange = drawScenario;
+$("#sim-discovered").onchange = drawScenario;
 $("#sim-conversion").oninput = drawScenario;
 
 // ----------------------------------------------------------------- init
